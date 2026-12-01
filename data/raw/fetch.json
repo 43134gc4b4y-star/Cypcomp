@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-01T05:48:02+00:00",
+"fetched_at": "2026-12-01T06:14:33+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -70341,7 +70341,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy All 4 You",
+"store": "Pharmacy Andria Neocleous - Kato Polemidia",
 "name": "Advancis Cholesterim Ultra x 30 Capsules",
 "price": 20.53,
 "currency": "EUR",
@@ -70351,7 +70351,7 @@
 "barcode": "5601653017176",
 "product_id": "gtin-5601653017176",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+All+4+You+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andria+Neocleous+-+Kato+Polemidia+Cyprus",
 "extra": {}
 },
 {
@@ -71465,7 +71465,7 @@
 "name": "Jimmy Choo I want Choo Gift Set Fragrances EDP60+BL100",
 "price": 69.75,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-papaellinas/p/jimmy-choo-i-want-choo-eau-de-parfum-60ml-body-lotion-100ml",
+"url": "https://fetch.com.cy/p/jimmy-choo-i-want-choo-eau-de-parfum-60ml-body-lotion-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/e89fd090-6395-4ba1-8960-e4edea66867d.jpg",
 "category": "Gift Boxes",
 "barcode": "3386460156004",
@@ -72101,7 +72101,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Andrea Varda",
+"store": "Pharmacy Karamanidou",
 "name": "Clinique Rinse Off Face Care Cleanser 150Ml",
 "price": 30.0,
 "currency": "EUR",
@@ -72111,7 +72111,7 @@
 "barcode": "20714015459",
 "product_id": "gtin-20714015459",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -72487,7 +72487,7 @@
 "side": "S",
 "store": "Pharmacy Elpida Petrou",
 "name": "Apivita Intimate Daily Gentle Cleansing Gel For The Intimate Area For Daily Use With Chamomile & Propolis, 300ml",
-"price": 11.52,
+"price": 9.27,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/apivita-intimate-daily-gentle-cleansing-gel-for-the-intimate-area-for-daily-use-with-chamomile-propolis-300ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/41feee32-debf-4fac-9199-c60fc11ff483.jpg",
@@ -72887,7 +72887,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Jimmy Choo Fever Eau De Parfum 100Ml",
-"price": 93.0,
+"price": 82.92,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/jimmy-choo-fever-eau-de-parfum-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/94e2e9bb-57b2-4a90-8807-6eda88eec67c.jpg",
@@ -73097,7 +73097,7 @@
 "name": "Philips Avent Ultra Soft Pacifier 6-18M Pink x2",
 "price": 11.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-georgia-georgiou-larnaca/p/philips-avent-ultra-soft-pacifier-6-18m-pink-baby-essential-product-x2",
+"url": "https://fetch.com.cy/p/philips-avent-ultra-soft-pacifier-6-18m-pink-baby-essential-product-x2",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/a19556b2-74ac-405a-a63f-4c2cd4b665e4.jpg",
 "category": "Baby Care",
 "barcode": "8710103938606",
@@ -73957,7 +73957,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Spiritou - Strovolos",
 "name": "Pesitro Kids Clever Ultra Soft 7680 Toothbrush Oral Care 3-5 Years",
 "price": 4.24,
 "currency": "EUR",
@@ -73967,7 +73967,7 @@
 "barcode": "6955338810323",
 "product_id": "gtin-6955338810323",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Spiritou+-+Strovolos+Cyprus",
 "extra": {}
 },
 {
@@ -74581,7 +74581,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy All 4 You",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Gum Soft Picks Pro Medium X30 ",
 "price": 7.06,
 "currency": "EUR",
@@ -74591,7 +74591,7 @@
 "barcode": "7630019905855",
 "product_id": "gtin-7630019905855",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+All+4+You+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -77157,17 +77157,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Antzelina - Larnaca",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Collistar Anti Water Talasso Body Scrub - 600 Grams",
 "price": 55.9,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-antzelina-larnaca/p/collistar-anti-water-talasso-body-scrub-600-grams",
+"url": "https://fetch.com.cy/p/collistar-anti-water-talasso-body-scrub-600-grams",
 "image": "https://media.beautyplaza.com/media/catalog/product/cache/6517c62f5899ad6aa0ba23ceb3eeff97/3/2/324_d06dabb2-0a41-486e-9f06-a7b3b900412e.jpg",
 "category": "Body Scrubs",
 "barcode": "8015150010504",
 "product_id": "gtin-8015150010504",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -78405,7 +78405,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Elizabeth Arden Green Tea Coconut Breeze Eau De Toilette Edt 50 Ml",
 "price": 20.25,
 "currency": "EUR",
@@ -78415,7 +78415,7 @@
 "barcode": "85805260118",
 "product_id": "gtin-85805260118",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -99879,7 +99879,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Jimmy Choo Rose Passion Eau De Parfum 100Ml + 7.5Ml + Body Lotion 100Ml S24",
-"price": 134.55,
+"price": 94.19,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/jimmy-choo-rose-passion-eau-de-parfum-100ml-75ml-body-lotion-100ml-s24",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/074ce55d-0640-4780-a1e3-1c657193cf3e.jpg",
@@ -101349,7 +101349,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Magda Papadopoulou",
 "name": "Power Health Classics Arthrosis 30 Tablets",
 "price": 16.7,
 "currency": "EUR",
@@ -101359,7 +101359,7 @@
 "barcode": "5200321008937",
 "product_id": "gtin-5200321008937",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Magda+Papadopoulou+Cyprus",
 "extra": {}
 },
 {
@@ -101621,7 +101621,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Charis Georgiou",
+"store": "Pharmacy Eleni Stamatogianni",
 "name": "Elgydium Clinic Perioblock Pro Toothpaste 50Ml",
 "price": 6.69,
 "currency": "EUR",
@@ -101631,7 +101631,7 @@
 "barcode": "3577056022302",
 "product_id": "gtin-3577056022302",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Charis+Georgiou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
 "extra": {}
 },
 {
@@ -102181,7 +102181,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Elina Tsielepi",
 "name": "Grigi Matte Long Stay Liquid Lipstick No 17",
 "price": 10.9,
 "currency": "EUR",
@@ -102191,7 +102191,7 @@
 "barcode": "5207042160173",
 "product_id": "gtin-5207042160173",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elina+Tsielepi+Cyprus",
 "extra": {}
 },
 {
@@ -103289,7 +103289,7 @@
 "name": "Revuele Wonder Collagen Boost Gel Cream - 50 Millilitres",
 "price": 12.95,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-antzelina-larnaca/p/revuele-wonder-collagen-boost-gel-cream-50-millilitres",
+"url": "https://fetch.com.cy/p/revuele-wonder-collagen-boost-gel-cream-50-millilitres",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/82a13159-ed0a-4e90-b6c5-5651f1e3d048/dc110d0b-6043-4a52-a709-ed845f59f84c.webp",
 "category": "Facial Creams",
 "barcode": "5061076240238",
@@ -104757,7 +104757,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Antri Kouzoupi - Strovolos",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "DISNEY BEAUTY BATH FIZZER SNOW WHITE",
 "price": 7.75,
 "currency": "EUR",
@@ -104767,7 +104767,7 @@
 "barcode": "5060599184425",
 "product_id": "gtin-5060599184425",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antri+Kouzoupi+-+Strovolos+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -105113,7 +105113,7 @@
 "name": "Pampers Active Baby No7 (15+ kg), 40 Pieces",
 "price": 15.11,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/pampers-active-baby-no7-15-kg-40-pieces",
+"url": "https://fetch.com.cy/p/pampers-active-baby-no7-15-kg-40-pieces",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/04/6439abbe-9ac1-4dd7-989e-02dd48761a2e.jpg",
 "category": "Diapers & Wipes",
 "barcode": "8700216894555",
@@ -106647,7 +106647,7 @@
 "side": "S",
 "store": "Pharmacy Andria Neocleous - Kato Polemidia",
 "name": "Apivita Promo Summer Protection Duo Bee Sun Safe Dry Touch Thin Face Cream Against Spots And Wrinkles Spf50, 50Ml And Gift Ha5 Honey Repair Serum, 10Ml, 1Set",
-"price": 21.9,
+"price": 17.63,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/apivita-promo-summer-protection-duo-bee-sun-safe-dry-touch-thin-face-cream-against-spots-and-wrinkles-spf50-50-millilitres-and-gift-ha5-honey-repair-serum-10-millilitres-1set",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/06/9e092863-36d2-4b17-a0fc-70e836142300.jpg",
@@ -107989,17 +107989,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Australian Gold Solar Dust Dark Tanning Power Gel Bronzer 237ml",
-"price": 19.46,
+"price": 14.92,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/australian-gold-solar-dust-dark-tanning-power-gel-bronzer-237ml",
+"url": "https://fetch.com.cy/p/australian-gold-solar-dust-dark-tanning-power-gel-bronzer-237ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/922a5220-e259-464d-943d-9cc0a09d4d7a/bfbeb98c-2453-403f-803e-b05644ca8a75.png",
 "category": "Sunscreen & Self Tan",
 "barcode": "54402412367",
 "product_id": "gtin-54402412367",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -108357,7 +108357,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy VTC",
 "name": "Invisibobble Hair Accessory Power Crystal Clear 3Pc",
 "price": 7.45,
 "currency": "EUR",
@@ -108367,7 +108367,7 @@
 "barcode": "4063528059123",
 "product_id": "gtin-4063528059123",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
 "extra": {}
 },
 {
@@ -108501,7 +108501,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Elpida Petrou",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Klorane Ultra Gentle Shampoo With Oat 3Years+ 200Ml",
 "price": 10.52,
 "currency": "EUR",
@@ -108511,7 +108511,7 @@
 "barcode": "3282770145366",
 "product_id": "gtin-3282770145366",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elpida+Petrou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
