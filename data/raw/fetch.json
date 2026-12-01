@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-11-30T04:49:41+00:00",
+"fetched_at": "2026-12-01T05:48:02+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -61445,7 +61445,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Uriage Gentle Deodorant Roll On 50ml",
 "price": 11.18,
 "currency": "EUR",
@@ -61455,7 +61455,7 @@
 "barcode": "3661434002687",
 "product_id": "gtin-3661434002687",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -61637,7 +61637,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Nektaria Konstantinou - Lakatamia",
+"store": "Pharmacy Magda Papadopoulou",
 "name": "Ahava Dead Sea Mud Purifying Mud Soap 100g",
 "price": 7.6,
 "currency": "EUR",
@@ -61647,7 +61647,7 @@
 "barcode": "697045153060",
 "product_id": "gtin-697045153060",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Magda+Papadopoulou+Cyprus",
 "extra": {}
 },
 {
@@ -61751,7 +61751,7 @@
 "side": "S",
 "store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Korres Aegean Bronze Shimmering Dry Oil For Face, Hair & Body, 50Ml",
-"price": 14.49,
+"price": 13.5,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/korres-aegean-bronze-shimmering-dry-oil-for-face-hair-body-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/04/2228ae7b-eb06-44b0-8aac-e7c7d9737983.jpg",
@@ -62261,7 +62261,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Grigi Lipstick Pro No 513 Vinyl Rose Mauve",
 "price": 7.9,
 "currency": "EUR",
@@ -62271,7 +62271,7 @@
 "barcode": "5207042385132",
 "product_id": "gtin-5207042385132",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -62533,7 +62533,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy VTC",
 "name": "Grigi Lipstick Pro No 520 Deep Coral Brick",
 "price": 7.9,
 "currency": "EUR",
@@ -62543,7 +62543,7 @@
 "barcode": "5207042385200",
 "product_id": "gtin-5207042385200",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
 "extra": {}
 },
 {
@@ -62789,7 +62789,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Chloe Philippou - Nicosia",
+"store": "Pharmacy All 4 You",
 "name": "Nuk First Choice+ Temperature Control 300Ml 0-6M Baby Bottles White Twin Pack",
 "price": 15.45,
 "currency": "EUR",
@@ -62799,7 +62799,7 @@
 "barcode": "4008600430230",
 "product_id": "gtin-4008600430230",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chloe+Philippou+-+Nicosia+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+All+4+You+Cyprus",
 "extra": {}
 },
 {
@@ -63397,7 +63397,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Elizabeth Arden White Tea Eau Fraiche Eau De Toilette 30 Ml",
 "price": 24.0,
 "currency": "EUR",
@@ -63407,7 +63407,7 @@
 "barcode": "85805214869",
 "product_id": "gtin-85805214869",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -64725,7 +64725,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Melco Express Discount Supermarket",
 "name": "L'Oreal Men Expert Pure Carbon Shower Gel 400Ml",
 "price": 3.19,
 "currency": "EUR",
@@ -64735,7 +64735,7 @@
 "barcode": "3600523881611",
 "product_id": "gtin-3600523881611",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Melco+Express+Discount+Supermarket+Cyprus",
 "extra": {}
 },
 {
@@ -66117,7 +66117,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Eleni Michael - Limassol",
 "name": "Hiskin Travel Set – Shower Gel & Body Balm Patches",
 "price": 11.64,
 "currency": "EUR",
@@ -66127,7 +66127,7 @@
 "barcode": "5905359808404",
 "product_id": "gtin-5905359808404",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 },
 {
@@ -68277,17 +68277,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Snuggle soother Ultra Soft 0-6m - Giraffe",
 "price": 24.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-papaellinas/p/snuggle-soother-ultra-soft-0-6m-giraffe",
+"url": "https://fetch.com.cy/p/snuggle-soother-ultra-soft-0-6m-giraffe",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/64be6442-3324-499d-ac46-e123c0f2f15d.jpg",
 "category": "Baby Care",
 "barcode": "8710103897040",
 "product_id": "gtin-8710103897040",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -69817,7 +69817,7 @@
 "name": "ice cream NESTLE Sticks 0% added sugar 2 X 62g - Almond",
 "price": 7.32,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/ice-cream-nestle-sticks-0-added-sugar-2-x-62g-almond",
+"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/ice-cream-nestle-sticks-0-added-sugar-2-x-62g-almond",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/05/4aa1c551-caca-48b3-962b-3556a117afbf.jpg",
 "category": "Pantry",
 "barcode": "",
@@ -69893,7 +69893,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "POWER HEALTH VITAMIN B12 500MCG 30s",
 "price": 9.68,
 "currency": "EUR",
@@ -69903,7 +69903,7 @@
 "barcode": "5013007076683",
 "product_id": "gtin-5013007076683",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -236064,6 +236064,102 @@
 "product_id": "gtin-5601653003193",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Karamanidou",
+"name": "Elizabeth Arden Ela Hyaluron Ceram Caps 60Pcs",
+"price": 109.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/elizabeth-arden-ela-hyaluron-ceram-caps-60pcs",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/f3e01e5f-fab5-49a7-8be4-291af34669c5.jpg",
+"category": "Pharmacy Karamanidou",
+"barcode": "85805232023",
+"product_id": "gtin-85805232023",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Mamilou",
+"name": "Elizabeth Arden Ceramide Premiere Intense Moisture and Renewal Eye Cream 15ml",
+"price": 58.5,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/elizabeth-arden-ceramide-premiere-intense-moisture-and-renewal-eye-cream-15ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/3eb79b04-fb6c-45aa-a071-a136f849b850.jpg",
+"category": "Pharmacy Eleni Mamilou",
+"barcode": "85805118891",
+"product_id": "gtin-85805118891",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Andrea Varda",
+"name": "Tangerine Duck For Him Eau De Toilette Perfume 100Ml",
+"price": 28.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-andrea-varda/p/mandarina-duck-mens-for-him-edt-100ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/2d74c2a4-d699-43b1-9275-06c94f578eb8.png",
+"category": "Pharmacy Andrea Varda",
+"barcode": "8058045433460",
+"product_id": "gtin-8058045433460",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Karamanidou",
+"name": "Clarins After Sun Soothing After Sun Balm Face And Body Care 150Ml",
+"price": 34.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/clarins-after-sun-soothing-after-sun-balm-face-and-body-care-150ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/c555644e-89f3-4ab5-ad2c-d7e29bf51d8d.jpg",
+"category": "Pharmacy Karamanidou",
+"barcode": "3666057115288",
+"product_id": "gtin-3666057115288",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Andrea Varda",
+"name": "Clarins Body Lotion Smoothing Moisture Milk 400 Ml",
+"price": 32.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-andrea-varda/p/clarins-body-lotion-smoothing-moisture-milk-400-ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/9766328f-09f4-4a58-926e-d31e2025c63c.png",
+"category": "Pharmacy Andrea Varda",
+"barcode": "3666057011092",
+"product_id": "gtin-3666057011092",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Karamanidou",
+"name": "So Candy Floss Body Body Mist 100Ml",
+"price": 5.75,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/so-candy-floss-body-mist-100ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/337364d5-d406-416c-95e8-1111ddfc3f14.jpg",
+"category": "Pharmacy Karamanidou",
+"barcode": "5018389015527",
+"product_id": "gtin-5018389015527",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 }
 ]
