@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-02T06:27:42+00:00",
+"fetched_at": "2026-12-02T06:40:10+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -38853,17 +38853,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Cheap Basket Supermarket - Larnaca",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Gillette Mach 3 Razor + 2 Blades",
 "price": 10.17,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/gillette-mach3-3blades-razor-2-blades",
+"url": "https://fetch.com.cy/p/gillette-mach3-3blades-razor-2-blades",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/582a7061-955d-4cfb-8470-0dba436b9db4.jpg",
 "category": "Shaving Accessories",
 "barcode": "7702018020676",
 "product_id": "gtin-7702018020676",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Cheap+Basket+Supermarket+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -39173,7 +39173,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Jimmy Choo I Want Choo Body Lotion 150Ml",
 "price": 21.75,
 "currency": "EUR",
@@ -39183,7 +39183,7 @@
 "barcode": "3386460121590",
 "product_id": "gtin-3386460121590",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -39477,7 +39477,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Centrum Junior Multivitamins For Kids Over 4Years Old With Blackberry-Lemon Flavor 30 Chewable Tablets",
 "price": 14.44,
 "currency": "EUR",
@@ -39487,7 +39487,7 @@
 "barcode": "5205396698847",
 "product_id": "gtin-5205396698847",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -40117,7 +40117,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Nektaria Konstantinou - Lakatamia",
 "name": "Jimmy Choo Fever Eau De Parfum 40ml",
 "price": 42.75,
 "currency": "EUR",
@@ -40127,7 +40127,7 @@
 "barcode": "3386460097345",
 "product_id": "gtin-3386460097345",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
 "extra": {}
 },
 {
@@ -40165,9 +40165,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Elpida Petrou",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Dr Jart+ Cicapair Tiger Grass Color Correcting Treatment, 15Ml",
-"price": 18.0,
+"price": 14.4,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/dr-jart-cicapair-tiger-grass-color-correcting-treatment-15ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/d63fd8f7-d6b9-4b73-9de0-8cefcb0d358d.jpg",
@@ -40175,7 +40175,7 @@
 "barcode": "8809724476168",
 "product_id": "gtin-8809724476168",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elpida+Petrou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -40727,7 +40727,7 @@
 "side": "S",
 "store": "Cheap Basket Supermarket - Larnaca",
 "name": "Dettol Disinfectant Liquid Lavender 500Ml",
-"price": 6.03,
+"price": 6.52,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/dettol-disinfectant-liquid-lavender-500ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/c46857a1-73a6-42f8-9682-812023eeedcd.jpg",
@@ -40741,7 +40741,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy KLG",
 "name": "Bio-Kult Pro-Cyan Urinary Care 15 Capsules",
 "price": 6.82,
 "currency": "EUR",
@@ -40751,7 +40751,7 @@
 "barcode": "5027314505026",
 "product_id": "gtin-5027314505026",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+KLG+Cyprus",
 "extra": {}
 },
 {
@@ -40805,7 +40805,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Charis Georgiou",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Grigi Matte Long Stay Liquid Lipstick No 04",
 "price": 10.9,
 "currency": "EUR",
@@ -40815,7 +40815,7 @@
 "barcode": "5207042160043",
 "product_id": "gtin-5207042160043",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Charis+Georgiou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -41637,7 +41637,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Karamanidou",
 "name": "Lorvenn No 6.73 Dark Blond Tobacco Permanent Hair Color With Keratin & Organic Olive Oil 70ml",
 "price": 6.12,
 "currency": "EUR",
@@ -41647,7 +41647,7 @@
 "barcode": "5201641656211",
 "product_id": "gtin-5201641656211",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -41671,7 +41671,7 @@
 "side": "S",
 "store": "Pharmacy Eleni Mamilou",
 "name": "Elizabeth Arden Eight Hour Miracle Oil, 100ml",
-"price": 36.0,
+"price": 28.8,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/elizabeth-arden-eight-hour-miracle-oil-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/a6cbd1e8-7a1f-4a4f-b51f-cda5ccfe8870.jpg",
@@ -41943,7 +41943,7 @@
 "side": "S",
 "store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Compeed Blister Plasters Medium Size 10 Pieces",
-"price": 14.99,
+"price": 11.75,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/compeed-blister-plasters-medium-size-10-pieces",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/5cce17fb-5f0a-4173-a46f-98ea9beaf806.jpg",
@@ -42311,7 +42311,7 @@
 "side": "S",
 "store": "Pharmacy Karamanidou",
 "name": "Elizabeth Arden Prevage Eye Advanced Serum Anti-Aging Eye Contour 20ml",
-"price": 108.0,
+"price": 86.4,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/elizabeth-arden-prevage-eye-advanced-serum-anti-aging-eye-contour-20ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/e02939cc-c0db-45a6-98ef-fdabda56c699.jpg",
@@ -42469,7 +42469,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Karamanidou",
 "name": "Lorvenn Supreme Reds No 6.62 Dark Blond Ruby Red. Permanent Hair Color New Auto Protective Formula With Keratin & Organic Olive Oil 70ml",
 "price": 6.12,
 "currency": "EUR",
@@ -42479,7 +42479,7 @@
 "barcode": "5201641707142",
 "product_id": "gtin-5201641707142",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -76261,7 +76261,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "E & F Pharmacy - Fragkiskos Marios Triantafyllou",
 "name": "Health Aid Guaramax 1000 Guarana Seed Extract 250Mg For Extra Energy Boost 30 Capsules",
 "price": 21.32,
 "currency": "EUR",
@@ -76271,7 +76271,7 @@
 "barcode": "5019781000692",
 "product_id": "gtin-5019781000692",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=E+%26+F+Pharmacy+-+Fragkiskos+Marios+Triantafyllou+Cyprus",
 "extra": {}
 },
 {
@@ -79301,7 +79301,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Elina Tsielepi",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Grigi Pro Palette No 45 Cookies & Brownies",
 "price": 17.49,
 "currency": "EUR",
@@ -79311,7 +79311,7 @@
 "barcode": "5207042300456",
 "product_id": "gtin-5207042300456",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elina+Tsielepi+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -79445,7 +79445,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Antonis Hadjiapostolou",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Collistar Ultra Regenerating Anti-Wrinkle Night Cream 50ml",
 "price": 60.54,
 "currency": "EUR",
@@ -79455,7 +79455,7 @@
 "barcode": "8015150240246",
 "product_id": "gtin-8015150240246",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antonis+Hadjiapostolou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -79557,7 +79557,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Antzelina - Larnaca",
 "name": "Grigi Matte Long Stay Liquid Lipstick No 46 1pc",
 "price": 10.65,
 "currency": "EUR",
@@ -79567,7 +79567,7 @@
 "barcode": "5207042160463",
 "product_id": "gtin-5207042160463",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -79655,7 +79655,7 @@
 "side": "S",
 "store": "Pharmacy Papaellinas",
 "name": "Nivea Deodorant Spray Derma Control Defend Extra Comfort 72h 150ml",
-"price": 5.9,
+"price": 4.72,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/nivea-deodorant-spray-derma-control-defend-extra-comfort-72h-150ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/9a605a81-b100-4e02-9989-fd88fd2fb909.webp",
@@ -79799,7 +79799,7 @@
 "side": "S",
 "store": "Pharmacy Elpida Petrou",
 "name": "Hipp Organic Combiotic Infant Baby Milk 2 350G",
-"price": 10.23,
+"price": 10.72,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/hipp-organic-combiotic-infant-baby-milk-2-350g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/12d435b3-fa7b-42c8-88ef-4e6d379d14be.jpg",
@@ -79959,7 +79959,7 @@
 "side": "S",
 "store": "Pharmacy Magda Papadopoulou",
 "name": "Korres Citrus Body Milk 200ml",
-"price": 9.18,
+"price": 8.55,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/korres-citrus-body-milk-200ml-r5d0",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/185ad3d6-cfdc-45ad-a60c-533168aa3038.webp",
@@ -80533,9 +80533,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Clarins Body Fit Active 200Ml",
-"price": 59.5,
+"price": 47.6,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/clarins-body-care-fit-active-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/e798dfc6-78bf-4aba-ba39-e220bbc246c9.jpeg",
@@ -80543,7 +80543,7 @@
 "barcode": "3666057201158",
 "product_id": "gtin-3666057201158",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -80645,17 +80645,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Andrea Varda",
+"store": "Pharmacy Zenon & Papaellinas",
 "name": "Ice Power Cold Therapy Gel with Pump 400ml – muscle pain relief gel with dispenser",
 "price": 25.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-andrea-varda/p/ice-power-cold-therapy-gel-with-pump-400ml-muscle-pain-relief-gel-with-dispenser",
+"url": "https://fetch.com.cy/p/ice-power-cold-therapy-gel-with-pump-400ml-muscle-pain-relief-gel-with-dispenser",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/e33e57c5-6cc0-4d1d-a84a-e06db924f6d0.jpeg",
 "category": "Vitamins & Supplements",
 "barcode": "6418029901606",
 "product_id": "gtin-6418029901606",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -80693,7 +80693,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Liza & Victoria Varelia’s",
 "name": "Uriel Latex Comfort, 1 Pair",
 "price": 6.5,
 "currency": "EUR",
@@ -80703,7 +80703,7 @@
 "barcode": "7297046810011",
 "product_id": "gtin-7297046810011",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
 "extra": {}
 },
 {
@@ -81047,7 +81047,7 @@
 "side": "S",
 "store": "Pharmacy Andrea Varda",
 "name": "Clinique Smart Clinical Repair Broad Spectrum Spf 30 75Ml",
-"price": 131.0,
+"price": 104.8,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/clinique-smart-clinical-repair-broad-spectrum-spf-30-75ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/0e57d08c-96cd-41d6-9673-23ad883a212f.png",
@@ -81463,7 +81463,7 @@
 "side": "S",
 "store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Himalaya Rose Face & Body Moisturizer Gel - 300ml",
-"price": 8.59,
+"price": 8.6,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/himalaya-rose-face-body-moisturizer-gel-300ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/eb22f81a-d1b8-4cc4-bc15-a6761a5e7a4f.jpg",
@@ -81605,7 +81605,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Korres Aegean Bronze Natural Body & Face Self Tan Serum 150ml",
 "price": 24.0,
 "currency": "EUR",
@@ -81615,7 +81615,7 @@
 "barcode": "5203069102608",
 "product_id": "gtin-5203069102608",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -81687,7 +81687,7 @@
 "side": "S",
 "store": "Cheap Basket Supermarket - Larnaca",
 "name": "Tassimo Jacobs Latte Macchiato Caramel 268G (8 Portions)",
-"price": 9.24,
+"price": 9.51,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/tassimo-jacobs-latte-macchiato-caramel-268g-8-portions",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/59cfb617-593b-47e8-be6e-cde8ddd3040f.jpg",
@@ -82775,7 +82775,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Max Factor Elixir Lip Liner No 55 Red Poppy",
-"price": 8.92,
+"price": 11.15,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/max-factor-elixir-lip-liner-no-55-red-poppy",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/5b842299-33d9-42d2-9a85-6cd35c580e8a.jpg",
@@ -83013,7 +83013,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Nivea Protect & Moisture Invisible SPF 50+ 150ml – sunscreen, body care",
 "price": 15.8,
 "currency": "EUR",
@@ -83023,7 +83023,7 @@
 "barcode": "4006000132853",
 "product_id": "gtin-4006000132853",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -83157,17 +83157,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Vasilina Perissiou",
+"store": "Pharmacy Papaellinas",
 "name": "Beauty Spring Thin 600 Scissor",
 "price": 9.5,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-vasilina-perissiou/p/beauty-spring-nickel-towel-scissor-600-silver-colour",
+"url": "https://fetch.com.cy/p/beauty-spring-nickel-towel-scissor-600-silver-colour",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/b2cdfa29-e0ca-4d26-ae06-39102000e53e.jpg",
 "category": "Cosmetic Tools",
 "barcode": "5202518006009",
 "product_id": "gtin-5202518006009",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Vasilina+Perissiou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -83415,7 +83415,7 @@
 "side": "S",
 "store": "Pharmacy Karamanidou",
 "name": "Elizabeth Arden Es 8-Flwr Goldn Nctr Oil 30Ml",
-"price": 140.5,
+"price": 132.0,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/elizabeth-arden-es-8-flwr-goldn-nctr-oil-30ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/8569bdfa-1c2f-4083-8a46-ef2e5e0c0b61.jpg",
@@ -83703,7 +83703,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Max Factor Masterpiece High Precision Liquid Eyeliner No 35",
-"price": 10.3,
+"price": 12.88,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/max-factor-masterpiece-high-precision-liquid-eyeliner-no-35",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/7d8c3657-ca15-430d-ac7a-b117f4a7c3d4.jpg",
@@ -83943,7 +83943,7 @@
 "side": "S",
 "store": "Pharmacy Antonis Hadjiapostolou",
 "name": "Ahava Soothing Salt Soap For Natural Hygiene 100G",
-"price": 3.98,
+"price": 4.95,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/ahava-soothing-salt-bar-soap-for-natural-hygiene-body-cleansingrenewal-100gr",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/be830f3c-3d52-43cd-9763-487caba1c5dc.jpg",
