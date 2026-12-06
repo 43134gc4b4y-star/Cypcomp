@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-06T13:33:32+00:00",
+"fetched_at": "2026-12-06T13:47:03+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -175813,17 +175813,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Salustar Wet Toilet Paper with Lotion 100 pcs",
 "price": 4.99,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/salustar-wc-toilet-wet-wipes",
+"url": "https://fetch.com.cy/p/salustar-wc-toilet-wet-wipes",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/b4ba0f32-9470-4c35-8b03-dde0ef6085f7.jpg",
 "category": "Wet Wipes",
 "barcode": "8410800056503",
 "product_id": "gtin-8410800056503",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -176469,7 +176469,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Leperdik - Ayios Andreas",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "medrull round cotton pads",
 "price": 1.75,
 "currency": "EUR",
@@ -176479,7 +176479,7 @@
 "barcode": "4742225007261",
 "product_id": "gtin-4742225007261",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Leperdik+-+Ayios+Andreas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -176631,7 +176631,7 @@
 "side": "S",
 "store": "Pharmacy Christiana Kari",
 "name": "Sensi Soft Zig Zag Precut Cotton Pads 70G",
-"price": 1.2,
+"price": 1.21,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/sensi-soft-zig-zag-precut-cotton-pads-70g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/29616950-80e8-4356-aff4-339eec2af806.png",
@@ -176853,7 +176853,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy VTC",
 "name": "Everyday Hyperdry Maxi Night Ultra Plus 18 Pieces Sanitary Pads",
 "price": 2.85,
 "currency": "EUR",
@@ -176863,7 +176863,7 @@
 "barcode": "5201263006364",
 "product_id": "gtin-5201263006364",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
 "extra": {}
 },
 {
@@ -177669,7 +177669,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Stamatogianni",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Vivicot Bio Night Sanitary Pads With Wings 10Pcs",
 "price": 3.8,
 "currency": "EUR",
@@ -177679,7 +177679,7 @@
 "barcode": "8032738360813",
 "product_id": "gtin-8032738360813",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -177941,7 +177941,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Charis Georgiou",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Eubos Urea 5 percent Hand Cream 75 millilitres",
 "price": 1.98,
 "currency": "EUR",
@@ -177951,7 +177951,7 @@
 "barcode": "4021354037562",
 "product_id": "gtin-4021354037562",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Charis+Georgiou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -178005,7 +178005,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Aloedent Aloe Vera Mouthwash 250ml",
 "price": 7.3,
 "currency": "EUR",
@@ -178015,7 +178015,7 @@
 "barcode": "5029354001254",
 "product_id": "gtin-5029354001254",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -178213,7 +178213,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Karamanidou",
 "name": "Elgydium Elgydium Eludril Care Daily Anti-Plaque Oral Solution 500Ml",
 "price": 10.85,
 "currency": "EUR",
@@ -178223,7 +178223,7 @@
 "barcode": "3577056021688",
 "product_id": "gtin-3577056021688",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -178519,7 +178519,7 @@
 "side": "S",
 "store": "Pharmacy Christina Nikiforou - Limassol",
 "name": "Octenident Mouthwash 250ml",
-"price": 13.6,
+"price": 13.93,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/octenident-mouthwash-250ml-twy0",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/e694c4e4-beac-44f9-9019-7ac66eb33cb8.jpg",
@@ -178613,7 +178613,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Elina Tsielepi",
 "name": "Gum Mouthwash Junior 6Years+ 300ml",
 "price": 6.3,
 "currency": "EUR",
@@ -178623,7 +178623,7 @@
 "barcode": "7630019902892",
 "product_id": "gtin-7630019902892",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elina+Tsielepi+Cyprus",
 "extra": {}
 },
 {
@@ -178965,7 +178965,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Karamanidou",
 "name": "Korres Yogurt Shower Gel",
 "price": 6.45,
 "currency": "EUR",
@@ -178975,7 +178975,7 @@
 "barcode": "",
 "product_id": "https://fetch.com.cy/p/korres-yogurt-shower-gel",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -179077,7 +179077,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Karmelia Tornariti - Kato Polemidia",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Korres Shower Gel Yoghurt 1L",
 "price": 21.9,
 "currency": "EUR",
@@ -179087,7 +179087,7 @@
 "barcode": "5203069138195",
 "product_id": "gtin-5203069138195",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karmelia+Tornariti+-+Kato+Polemidia+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -179557,7 +179557,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "M-Free Roll On Refill Set 75ml",
 "price": 13.49,
 "currency": "EUR",
@@ -179567,13 +179567,13 @@
 "barcode": "5205507020208",
 "product_id": "gtin-5205507020208",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Leperdik - Ayios Andreas",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Pharmalead Men, Deo Roll On, 50Ml",
 "price": 5.5,
 "currency": "EUR",
@@ -179583,7 +179583,7 @@
 "barcode": "5205352019020",
 "product_id": "gtin-5205352019020",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Leperdik+-+Ayios+Andreas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -180517,7 +180517,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Karamanidou",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Avene Cleanance Micellar Water 400Ml",
 "price": 18.4,
 "currency": "EUR",
@@ -180527,7 +180527,7 @@
 "barcode": "3282770037319",
 "product_id": "gtin-3282770037319",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -180535,7 +180535,7 @@
 "side": "S",
 "store": "Pharmacy Karamanidou",
 "name": "Pharmasept Baby Care Micellar Water 300ml",
-"price": 10.3,
+"price": 10.07,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/pharmasept-baby-care-micellar-water-300ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/03/09281030-8440-4f8f-840a-7c2a77c35c4a.jpg",
@@ -180773,7 +180773,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Charis Christofides",
 "name": "Ego Q.v Lip Balm",
 "price": 9.67,
 "currency": "EUR",
@@ -180783,7 +180783,7 @@
 "barcode": "93556682",
 "product_id": "gtin-93556682",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Charis+Christofides+Cyprus",
 "extra": {}
 },
 {
@@ -181189,7 +181189,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Rafael Neofitou",
+"store": "Pharmacy Zenon & Georgia Zenonos",
 "name": "Svr Sun Secure After Sun Spray 200Ml",
 "price": 20.63,
 "currency": "EUR",
@@ -181199,7 +181199,7 @@
 "barcode": "3662361001798",
 "product_id": "gtin-3662361001798",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Rafael+Neofitou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Georgia+Zenonos+Cyprus",
 "extra": {}
 },
 {
@@ -202519,7 +202519,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Naturesplus Power Teen For Her Wild Berry Multivitamin 60 Chewables",
-"price": 51.75,
+"price": 43.99,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/naturesplus-power-teen-for-her-wild-berry-multivitamin-60-chewables",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/05914dd3-fcaf-4ac3-88d2-82b0515e9a2b/7800b3f2-950a-49a3-9a6c-ed4754f1590f.jpg",
@@ -202807,7 +202807,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Kikka Boo Bell Toy Jungle King",
-"price": 9.78,
+"price": 8.3,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/kikka-boo-bell-toy-jungle-king",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/c6d5ce95-5527-4c84-b073-2167e7c91027.jpg",
@@ -203031,7 +203031,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Kikka Boo Food Bag Dark Grey 28x10x8",
-"price": 12.07,
+"price": 10.27,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/kikka-boo-food-bag-dark-grey-28x10x8",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/4a28d28a-945a-4cd5-bc90-9cd9f2c6a71f.jpg",
@@ -203191,7 +203191,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "L'Oreal Elvive Total Repair 5 Shampoo 400Ml",
-"price": 7.3,
+"price": 6.21,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/loreal-elvive-shampoo-total-repair-5-400ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/cb0e69c9-2813-4197-a48b-73472236b7ba.jpg",
@@ -203335,7 +203335,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Loreal Men Expert Anti-Perspirant Clean Power 250Ml",
-"price": 4.6,
+"price": 3.91,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/loreal-men-expert-anti-perspirant-clean-power-250ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/4f66a070-c1de-4ec1-b539-57e3e77369a8.jpg",
