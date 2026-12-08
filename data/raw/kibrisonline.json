@@ -1,6 +1,6 @@
 {
 "source": "kibrisonline",
-"fetched_at": "2026-12-07T16:50:59+00:00",
+"fetched_at": "2026-12-08T17:58:34+00:00",
 "offers": [
 {
 "source": "kibrisonline",
@@ -170918,22 +170918,6 @@
 "source": "kibrisonline",
 "side": "N",
 "store": "Özsipahi Market",
-"name": "Lezita Dökme Nugget 1kg 1kg",
-"price": 275.0,
-"currency": "TRY",
-"url": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/lezita-dokme-nugget-1kg",
-"image": "https://kibrisonlinemarket.com/api/uploads/c0015c11861c74d574c0e9c0.webp",
-"category": "Dondurulmuş",
-"barcode": "",
-"product_id": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/lezita-dokme-nugget-1kg",
-"town": "Lefkoşa",
-"maps": "https://www.google.com/maps/search/?api=1&query=%C3%96zsipahi+Market+Lefko%C5%9Fa+Cyprus",
-"extra": {}
-},
-{
-"source": "kibrisonline",
-"side": "N",
-"store": "Özsipahi Market",
 "name": "Lezita Dökme Kasap Köfte 1kg 1kg",
 "price": 285.0,
 "currency": "TRY",
@@ -170942,22 +170926,6 @@
 "category": "Dondurulmuş",
 "barcode": "",
 "product_id": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/lezita-dokme-kasap-kofte-1kg",
-"town": "Lefkoşa",
-"maps": "https://www.google.com/maps/search/?api=1&query=%C3%96zsipahi+Market+Lefko%C5%9Fa+Cyprus",
-"extra": {}
-},
-{
-"source": "kibrisonline",
-"side": "N",
-"store": "Özsipahi Market",
-"name": "Lezita Parmak ( inegöl) Köfte",
-"price": 115.0,
-"currency": "TRY",
-"url": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/lezita-parmak-inegol-kofte",
-"image": "https://kibrisonlinemarket.com/api/uploads/284f97fc439bc37e3447055d.webp",
-"category": "Dondurulmuş",
-"barcode": "",
-"product_id": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/lezita-parmak-inegol-kofte",
 "town": "Lefkoşa",
 "maps": "https://www.google.com/maps/search/?api=1&query=%C3%96zsipahi+Market+Lefko%C5%9Fa+Cyprus",
 "extra": {}
@@ -173278,22 +173246,6 @@
 "category": "Ev & Yaşam",
 "barcode": "",
 "product_id": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/bambu-adana-sis-35-cm",
-"town": "Lefkoşa",
-"maps": "https://www.google.com/maps/search/?api=1&query=%C3%96zsipahi+Market+Lefko%C5%9Fa+Cyprus",
-"extra": {}
-},
-{
-"source": "kibrisonline",
-"side": "N",
-"store": "Özsipahi Market",
-"name": "Golf Spray Powder Musk Oda Kokusu",
-"price": 150.0,
-"currency": "TRY",
-"url": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/golf-spray-powder-musk",
-"image": "https://kibrisonlinemarket.com/api/uploads/e8f545b190e2f58f13a8da2e.webp",
-"category": "Ev & Yaşam",
-"barcode": "",
-"product_id": "https://kibrisonlinemarket.com/m/ozsipahi-market-lefkosa/golf-spray-powder-musk",
 "town": "Lefkoşa",
 "maps": "https://www.google.com/maps/search/?api=1&query=%C3%96zsipahi+Market+Lefko%C5%9Fa+Cyprus",
 "extra": {}
