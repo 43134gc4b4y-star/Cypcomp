@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-09T19:13:34+00:00",
+"fetched_at": "2026-12-09T16:56:00+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -240336,6 +240336,22 @@
 "product_id": "gtin-85805253417",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Nektaria Konstantinou - Lakatamia",
+"name": "Revuele Foaming Body Scrub Coconut& Mint 200Ml",
+"price": 8.2,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-nektaria-konstantinou-lakatamia/p/revuele-foaming-body-scrub-coconut-mint-200ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/ae29006d-a931-4041-bd5a-e43e4108c39c.jpg",
+"category": "Pharmacy Nektaria Konstantinou - Lakatamia",
+"barcode": "5060565103290",
+"product_id": "gtin-5060565103290",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
 "extra": {}
 }
 ]
