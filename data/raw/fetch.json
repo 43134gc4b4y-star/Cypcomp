@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-11T20:15:15+00:00",
+"fetched_at": "2026-12-11T20:27:55+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -17897,7 +17897,7 @@
 "name": "Panthenol Extra Kids Deo My First Roll-On 50Ml.",
 "price": 8.25,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-kiza/p/panthenol-extra-kids-deo-my-first-roll-on-50ml",
+"url": "https://fetch.com.cy/p/panthenol-extra-kids-deo-my-first-roll-on-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/1f231a15-e2bf-47c8-8afa-cdd93afab527.jpg",
 "category": "Body Care",
 "barcode": "5200312244436",
@@ -18055,7 +18055,7 @@
 "side": "S",
 "store": "Pharmacy Karamanidou",
 "name": "Elizabeth Arden Prevage Anti Ageing Spf 15 Eye Cream Care 15Ml",
-"price": 91.0,
+"price": 72.8,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/elizabeth-arden-prevage-anti-ageing-spf-15-eye-cream-care-15ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/74e6f98c-5181-431f-b014-626dc3cc7796.jpg",
@@ -18597,22 +18597,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Zenon & Papaellinas",
-"name": "Trussardi Donna Eau de Parfum Gift Set 50ml + Body Lotion 100ml Promo",
-"price": 100.0,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/trussardi-donna-eau-de-parfum-gift-set-50ml-body-lotion-100ml-promo",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/75e55b4d-c0e1-4ef6-bd2b-e9b076d7d442.jpg",
-"category": "Gift Boxes",
-"barcode": "8058045437949",
-"product_id": "gtin-8058045437949",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "MAS supermarket Panagiotis Charalambous",
 "name": "Heinz Mayionnaise 395G",
 "price": 3.6,
@@ -18848,22 +18832,6 @@
 "product_id": "gtin-5203069013461",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karacosta+-+Nicosia+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Babyono Bamboo Knitted Blanket Dark Grey 75X100Cm",
-"price": 18.47,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/babyono-bamboo-knitted-blanket-dark-grey-75x100cm",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/4ebc21d0-d14c-419d-bb77-b71f730036ad.jpg",
-"category": "Blankets",
-"barcode": "5901435415412",
-"product_id": "gtin-5901435415412",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -19991,9 +19959,9 @@
 "side": "S",
 "store": "Pharmacy Chloe Philippou - Nicosia",
 "name": "Harrogate Sulphur Body Wash 250Ml",
-"price": 16.0,
+"price": 16.01,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/harrogate-sulphur-body-wash-250ml",
+"url": "https://fetch.com.cy/s/pharmacy-chloe-philippou-nicosia/p/harrogate-sulphur-body-wash-250ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/cfd3ddf8-d4c4-4221-983c-ac79c1df99aa.jpg",
 "category": "Body Washes",
 "barcode": "5029541000138",
@@ -20032,22 +20000,6 @@
 "product_id": "gtin-3800003313223",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Aveeno Baby Daily Care Cream 100Ml",
-"price": 11.73,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/aveeno-baby-daily-care-cream-100ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/ac82320a-f348-4009-97d4-2086c0dc7347.jpg",
-"category": "Health",
-"barcode": "3574661493787",
-"product_id": "gtin-3574661493787",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -20633,7 +20585,7 @@
 "name": "Clinique Moisture Surge Body Hydrator 200ml",
 "price": 33.6,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/clinique-moisture-surge-body-hydrator-200ml",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/clinique-moisture-surge-body-hydrator-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/577f725b-4846-4a4e-84de-5a375e783b0f.jpg",
 "category": "Body Lotions",
 "barcode": "192333235362",
@@ -20661,7 +20613,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Liza & Victoria Varelia’s",
 "name": "Maxivita Septangin Iceland Moss Sore Throat Lozenges, X16",
 "price": 5.9,
 "currency": "EUR",
@@ -20671,7 +20623,7 @@
 "barcode": "8595011144499",
 "product_id": "gtin-8595011144499",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
 "extra": {}
 },
 {
@@ -20965,7 +20917,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "E & F Pharmacy - Fragkiskos Marios Triantafyllou",
 "name": "Linea Mama Sweet Almond Body Butter 300ml",
 "price": 33.89,
 "currency": "EUR",
@@ -20975,7 +20927,7 @@
 "barcode": "8058774300187",
 "product_id": "gtin-8058774300187",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=E+%26+F+Pharmacy+-+Fragkiskos+Marios+Triantafyllou+Cyprus",
 "extra": {}
 },
 {
@@ -21017,7 +20969,7 @@
 "name": "Ice Hot Dolorelax Reusable Pillow With Velcro Fixing 11X26 Cm",
 "price": 11.82,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/ice-hot-dolorelax-reusable-pillow-with-velcro-fixing-11x26-cm",
+"url": "https://fetch.com.cy/s/pharmacy-liza-victoria-varelias/p/ice-hot-dolorelax-reusable-pillow-with-velcro-fixing-11x26-cm",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/28500bce-13f4-42de-9dc3-e2245e1a8f55.jpg",
 "category": "Health & Beauty",
 "barcode": "8017045007316",
@@ -21045,22 +20997,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Holika Holika Soda Pore Clear Enzyme Powder Wash 60g",
-"price": 26.88,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/holika-holika-soda-pore-clear-enzyme-powder-wash-60g",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/83af09a0-65c4-4d98-b889-c38ad5202ab8.jpeg",
-"category": "Costume Makeup",
-"barcode": "8806334389703",
-"product_id": "gtin-8806334389703",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy IZK - Larnaca",
 "name": "Vaseline Intensive Care Cocoa Radiant Spray Moisturiser 190Ml",
 "price": 5.85,
@@ -21072,22 +21008,6 @@
 "product_id": "gtin-8712561676106",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+IZK+-+Larnaca+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Eleni Mamilou",
-"name": "Wella Professionals Koleston Perfect 8/2 Light Blonde/Matte Permanent",
-"price": 5.04,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/wella-professionals-koleston-perfect-82-light-blondematte-permanent",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/e37b2dd1-a5f3-4708-8224-a50c38251a76.jpg",
-"category": "Hair Dyes & Color Treatments",
-"barcode": "5202300043304",
-"product_id": "gtin-5202300043304",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -21477,22 +21397,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
-"name": "Nivea Fresh Rose Touch Anti Perspirant Roll-on Deo 50ml",
-"price": 4.7,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-papaellinas/p/nivea-fresh-rose-touch-anti-perspirant-roll-on-deo-50ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/391ae739-3304-44da-beee-43b3700b79fe.jpg",
-"category": "Deodorants",
-"barcode": "42419303",
-"product_id": "gtin-42419303",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy IZK - Larnaca",
 "name": "Johnson'S Baby Shampoo 300 Ml",
 "price": 1.9,
@@ -21781,17 +21685,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Nivea Men 93388 Deep Sport Roll On 50Ml",
 "price": 3.76,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/nivea-men-93388-deep-sport-roll-on-50ml",
+"url": "https://fetch.com.cy/s/pharmacy-karamanidou/p/nivea-men-93388-deep-sport-roll-on-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/c5b53185-2c8b-4d14-8875-3f6c2b2a2c01.jpg",
 "category": "Body Care",
 "barcode": "4006000090344",
 "product_id": "gtin-4006000090344",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -22165,7 +22069,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Nivea Men Deep Black Carbon Beat Roll On 50Ml",
 "price": 3.45,
 "currency": "EUR",
@@ -22175,7 +22079,7 @@
 "barcode": "4005900874962",
 "product_id": "gtin-4005900874962",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -22224,22 +22128,6 @@
 "product_id": "gtin-5201314107064",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Mini+Market+-+Olympic+Residence+-+Limassol+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Papaellinas",
-"name": "Nivea Invisible Black & White Silky Ultimate Impact Spray 150ml",
-"price": 5.59,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/nivea-black-white-invisible-ultimate-impact-spray-body-deodorant-150ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/2f4fce4d-39b2-4448-9448-c48e0b366b1c.jpg",
-"category": "Deodorants",
-"barcode": "4005900730275",
-"product_id": "gtin-4005900730275",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -22576,22 +22464,6 @@
 "product_id": "gtin-7630019904063",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chara+Nicolaou+Mega+Cross+Platy+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy IZK - Larnaca",
-"name": "Depurdent Toothpaste 70G",
-"price": 7.12,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-izk-larnaca/p/depurdent-toothpaste-70g",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/12ee7490-8324-400e-824e-d0173e8ed69c.jpg",
-"category": "Toothpastes",
-"barcode": "7611841126090",
-"product_id": "gtin-7611841126090",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+IZK+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -23765,7 +23637,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Spiritou - Strovolos",
 "name": "Intermed Unicept Toothpaste 100ml",
 "price": 7.04,
 "currency": "EUR",
@@ -23775,7 +23647,7 @@
 "barcode": "5205152008903",
 "product_id": "gtin-5205152008903",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Spiritou+-+Strovolos+Cyprus",
 "extra": {}
 },
 {
@@ -24725,22 +24597,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Zenon & Papaellinas",
-"name": "EVERYDAY Hyperdry, Maxi Night Ultra Plus, Sanitary Napkins Suitable for Night or Heavy Flow Cases - 30pcs.",
-"price": 8.67,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-zenon-papaellinas/p/everyday-hyperdry-maxi-night-ultra-plus-sanitary-napkins-suitable-for-night-or-heavy-flow-cases-30pcs",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/ed7db011-3a83-47c6-8622-b80cbbadb5c6.webp",
-"category": "Menstrual Pads",
-"barcode": "5201263181047",
-"product_id": "gtin-5201263181047",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Liza & Victoria Varelia’s",
 "name": "Mam Comfort Silicone Soother 0-2M, Color Pink (Pack Of 2)",
 "price": 10.8,
@@ -24784,22 +24640,6 @@
 "product_id": "gtin-5200100942537",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Cheap+Basket+Supermarket+-+Larnaca+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Antonio Banderas King Of Seduction Edt Men's Perfume 100Ml",
-"price": 32.75,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/antonio-banderas-king-of-seduction-men-eau-de-toilette-men-100ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/dde6f9db-4839-41f6-b553-17147fe4e532.jpg",
-"category": "Eau de Toilette",
-"barcode": "8411061784273",
-"product_id": "gtin-8411061784273",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -24864,22 +24704,6 @@
 "product_id": "gtin-5201024653202",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Melco+Express+Discount+Supermarket+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Eleni Mamilou",
-"name": "Sempercare (75) 7-8M Velvet Powder&Latex Free Examination Gloves 100Pcs - 41024",
-"price": 15.39,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/nitrile-velvet-100pcs-medium",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/2c172af9-3938-4151-8fe2-adcd3e26c43d.jpg",
-"category": "Disposable Gloves",
-"barcode": "9001570532879",
-"product_id": "gtin-9001570532879",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -25013,17 +24837,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy IZK - Larnaca",
 "name": "Collistar Art Design Lipstick Mat",
 "price": 24.9,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/collistar-art-design-lipstick-mat",
+"url": "https://fetch.com.cy/s/pharmacy-izk-larnaca/p/collistar-art-design-lipstick-mat",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/cb8e66b8-c530-4d01-982d-ad98feab4c2a.jpg",
 "category": "Lipsticks",
 "barcode": "",
 "product_id": "https://fetch.com.cy/p/collistar-art-design-lipstick-mat",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+IZK+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -25877,17 +25701,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Christina Papagiorgiou - Larnaca",
+"store": "Pharmacy Eleni Kiza",
 "name": "Max Factor Facefinity Compact Foundation Sand 05 Shade 10G",
 "price": 20.5,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-christina-papagiorgiou-larnaca/p/max-factor-facefinity-compact-foundation-sand-05-shade-10g",
+"url": "https://fetch.com.cy/p/max-factor-facefinity-compact-foundation-sand-05-shade-10g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/70c30884-9756-457c-a087-93113b4f5ab6.jpg",
 "category": "Cosmetics",
 "barcode": "8005610545035",
 "product_id": "gtin-8005610545035",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Christina+Papagiorgiou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Kiza+Cyprus",
 "extra": {}
 },
 {
@@ -25909,17 +25733,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Clinique Even Better Dark Spot Clearing Serum 50ml",
 "price": 112.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/clinique-even-better-dark-spot-clearing-serum-50ml",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/clinique-even-better-dark-spot-clearing-serum-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/2016e17e-67bf-4be5-af69-5c3395736b7e.jpg",
 "category": "Serums & Facial Oils",
 "barcode": "192333166932",
 "product_id": "gtin-192333166932",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -26073,7 +25897,7 @@
 "name": "Nivea Men Sensitive Shaving Gel – 200ml",
 "price": 5.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/nivea-men-sensitive-shaving-gel-200ml",
+"url": "https://fetch.com.cy/s/melco-express-discount-supermarket/p/nivea-men-sensitive-shaving-gel-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/4c147cf5-b5e9-4602-8c0b-a50bf0ec6206.jpg",
 "category": "Intimate Shaving",
 "barcode": "4005808222889",
@@ -26581,22 +26405,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Mushie Ball Teether Dove Gray Grey Baby Teething Toy",
-"price": 7.73,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/mushie-teether-ball-dove-grey",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/6e5d99d6-cf5f-49b5-a226-6f77f975d420.jpg",
-"category": "Teething Toys",
-"barcode": "810052461205",
-"product_id": "gtin-810052461205",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Nektaria Konstantinou - Lakatamia",
 "name": "Korres Set Yoghurt Kids Comfort Sunscreen Spray Body & Face Spf50 150Ml & Gift Bucket Hat Set With Children'S Sunscreen Spray Body & Face & Gift Hat",
 "price": 21.6,
@@ -26773,17 +26581,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Clarins Tonic Sugar Polisher 8.8 Oz Bath & Body 250G",
 "price": 41.6,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/clarins-tonic-sugar-polisher-88-oz-bath-body-250g",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/clarins-tonic-sugar-polisher-88-oz-bath-body-250g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/c6752b35-84db-4e4e-b10a-2ca01ab1f3c6.jpg",
 "category": "Skincare",
 "barcode": "3666057031380",
 "product_id": "gtin-3666057031380",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
