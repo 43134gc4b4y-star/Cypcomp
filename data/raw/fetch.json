@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-13T20:00:59+00:00",
+"fetched_at": "2026-12-13T17:55:49+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -238896,6 +238896,54 @@
 "product_id": "gtin-8004030750036",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=MAS+supermarket+Panagiotis+Charalambous+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Michael - Limassol",
+"name": "Seventeen Matlishious Super Stay Lip Color No.42 4Ml",
+"price": 12.2,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/seventeen-matlishious-super-stay-lip-color-no42-4ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/85c19bf8-253f-471b-a9d4-2126546a0726.jpg",
+"category": "Pharmacy Eleni Michael - Limassol",
+"barcode": "5201641034583",
+"product_id": "gtin-5201641034583",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Karamanidou",
+"name": "Bumble And Bumble - Sumo Gel - 50 Ml",
+"price": 29.5,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/bumble-and-bumble-sumo-gel-50-ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/9e7143a9-2ec8-4039-9f7a-9fb7392b3d9b.jpg",
+"category": "Body Care",
+"barcode": "685428021105",
+"product_id": "gtin-685428021105",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy IZK - Larnaca",
+"name": "Labo Fillerina Plus Dermo Cosmetic Filler Treatment For At- Home Use Grade 5 2x30ml",
+"price": 147.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/labo-fillerina-plus-dermo-cosmetic-filler-treatment-for-at-home-use-grade-5-2x30ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/7e2263a2-c132-4aa4-8cae-20c3bc977e00.png",
+"category": "Care Products",
+"barcode": "8051417205900",
+"product_id": "gtin-8051417205900",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+IZK+-+Larnaca+Cyprus",
 "extra": {}
 }
 ]
