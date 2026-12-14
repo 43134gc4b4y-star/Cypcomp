@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-14T21:45:46+00:00",
+"fetched_at": "2026-12-14T19:26:25+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -236800,6 +236800,54 @@
 "product_id": "gtin-8719033869967",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Yiangou - Egkomi",
+"name": "Curaprox Be You Combo-Yellow 90 ml + Toothbrush",
+"price": 11.5,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/curaprox-be-you-combo-yellow-90-ml-toothbrush",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/578fe481-85ac-460d-ad35-6f0896d497de.jpg",
+"category": "Cosmetics Gift Boxes & Sets",
+"barcode": "7612412424652",
+"product_id": "gtin-7612412424652",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Yiangou+-+Egkomi+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
+"name": "Biocare Magnesium Malate For  Energy Booster Support & Muscle Function X90",
+"price": 25.63,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/biocare-magnesium-malate-for-energy-booster-support-muscle-function-x90",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/c554380d-2285-46b7-9b76-40e072ac04cc.jpg",
+"category": "Weight Control & Detox",
+"barcode": "5033290120696",
+"product_id": "gtin-5033290120696",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Christina Nikiforou - Limassol",
+"name": "Mium Lab Energy Sugar Free 42 Gummies  Vegan Supplement",
+"price": 20.61,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/mium-lab-energy-sugar-free-42-gummies-vegan-supplement",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/a3804535-e86e-48fe-8ab2-5482a73550e2.png",
+"category": "Vitamins & Minerals",
+"barcode": "3760325687320",
+"product_id": "gtin-3760325687320",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Christina+Nikiforou+-+Limassol+Cyprus",
 "extra": {}
 }
 ]
