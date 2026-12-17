@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-17T11:29:37+00:00",
+"fetched_at": "2026-12-17T11:43:24+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -133541,17 +133541,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Papaellinas",
 "name": "Clarins Lotus Face Treatment Oil 1.0 Oz 30 Ml",
 "price": 38.4,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/clarins-lotus-face-treatment-oil-10-oz-30-ml",
+"url": "https://fetch.com.cy/p/clarins-lotus-face-treatment-oil-10-oz-30-ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/73951406-c00a-4347-9fed-69aa88a544f8.jpg",
 "category": "Skincare",
 "barcode": "3666057030956",
 "product_id": "gtin-3666057030956",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -133671,9 +133671,9 @@
 "side": "S",
 "store": "Cheap Basket Supermarket - Larnaca",
 "name": "PILOT SPOTILITER VW BEGREEN YELLOW AND PINK MEDIUM TIP",
-"price": 1.6,
+"price": 1.92,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/pilot-spotiliter-vw-begreen-yellow-and-pink-medium-tip",
+"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/pilot-spotiliter-vw-begreen-yellow-and-pink-medium-tip",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/11/82ad3d82-3d5e-4508-9b2b-5ab3f471cad3.png",
 "category": "Desktop Stationery",
 "barcode": "4902505324536",
@@ -134005,7 +134005,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
+"store": "Pharmacy Liza Papadopoulou - Larnaca",
 "name": "Korres Almond Nut Hand Cream 50 millilitres",
 "price": 6.4,
 "currency": "EUR",
@@ -134015,7 +134015,7 @@
 "barcode": "5203069135095",
 "product_id": "gtin-5203069135095",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -134693,7 +134693,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Elpida Petrou",
 "name": "Body Farm Donkey Milk Cleansing Face Gel 250ml",
 "price": 14.4,
 "currency": "EUR",
@@ -134703,7 +134703,7 @@
 "barcode": "5204702020280",
 "product_id": "gtin-5204702020280",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elpida+Petrou+Cyprus",
 "extra": {}
 },
 {
@@ -135447,7 +135447,7 @@
 "side": "S",
 "store": "Cheap Basket Supermarket - Larnaca",
 "name": "Post it Index 25.4 x 43.2mm 50 Strips ARROW",
-"price": 6.1,
+"price": 4.5,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/post-it-index-254-x-432mm-50-strips-arrow-ldrf",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/11/25edd396-84f6-4a63-a4f7-d1599dbf7317.jpg",
@@ -136085,22 +136085,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
-"name": "Oppo Posture Aid/Clavicle 2075 MEDIUM",
-"price": 25.9,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/oppo-posture-aidclavicle-2075-medium",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/69f78862-9229-4c07-b8ef-b954b166ec69.jpg",
-"category": "Support & Protection",
-"barcode": "719863692609",
-"product_id": "gtin-719863692609",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Ayios Minas",
 "name": "Mam Bite & Relax Blue Teether 2M+",
 "price": 6.15,
@@ -136629,7 +136613,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Zenon & Papaellinas",
+"store": "Pharmacy VTC",
 "name": "Mustela 2In1 Cleansing Gel Hair & Body 200ml",
 "price": 7.95,
 "currency": "EUR",
@@ -136639,7 +136623,7 @@
 "barcode": "3504105028183",
 "product_id": "gtin-3504105028183",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
 "extra": {}
 },
 {
@@ -136933,17 +136917,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Mamilou",
+"store": "Pharmacy Papaellinas",
 "name": "Clarins Eau Ressourçante Comforting Silky Body Care Cream Care 200Ml",
 "price": 35.19,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-mamilou/p/clarins-eau-ressourcante-comforting-silky-body-care-cream-care-200ml",
+"url": "https://fetch.com.cy/p/clarins-eau-ressourcante-comforting-silky-body-care-cream-care-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/58c57e0c-52c2-4345-b760-87f100eb314a.jpg",
 "category": "Body Lotions",
 "barcode": "3666057025990",
 "product_id": "gtin-3666057025990",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -137145,7 +137129,7 @@
 "name": "Jack N' Jill Toothpaste Raspberry 50g",
 "price": 6.4,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/jack-n-jill-kids-natural-toothpaste-raspberry-50g",
+"url": "https://fetch.com.cy/s/pharmacy-karmelia-tornariti-kato-polemidia/p/jack-n-jill-kids-natural-toothpaste-raspberry-50g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/e615e07c-3ae2-4489-8549-feb100056731.jpg",
 "category": "Toothpastes",
 "barcode": "9312657007013",
@@ -137157,9 +137141,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Chara Nicolaou Mega Cross Platy",
 "name": "Victoria Vogue Beauty Gloves",
-"price": 3.65,
+"price": 4.0,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/victoria-vogue-beauty-gloves",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/87c8c197-b5a8-4f69-8968-1b3b257a9dc6.jpg",
@@ -137167,7 +137151,7 @@
 "barcode": "76572258101",
 "product_id": "gtin-76572258101",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chara+Nicolaou+Mega+Cross+Platy+Cyprus",
 "extra": {}
 },
 {
@@ -137909,17 +137893,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza & Victoria Varelia’s",
+"store": "Pharmacy Papaellinas",
 "name": "Nivea Men Magnesium Dry Roll-On Deodorant 50Ml",
 "price": 3.35,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-liza-victoria-varelias/p/nivea-men-magnesium-dry-roll-on-body-deodorant-50ml",
+"url": "https://fetch.com.cy/p/nivea-men-magnesium-dry-roll-on-body-deodorant-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/b17af767-00d6-4e7e-a477-e8a159843693.jpg",
 "category": "Body Care",
 "barcode": "4005900827852",
 "product_id": "gtin-4005900827852",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -180825,7 +180809,7 @@
 "name": "Ahava Lip Line Wrinkle Treatment With Dead Sea Minerals 15ml",
 "price": 44.79,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/ahava-lip-line-wrinkle-treatment-with-dead-sea-minerals-15ml",
+"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/ahava-lip-line-wrinkle-treatment-with-dead-sea-minerals-15ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/4c2735f6-f696-444f-b32d-6c89594d894b/3b658c4a-f6f6-4864-941d-60896aaeddf2.jpg",
 "category": "Pharmacy Epharmadora by P.G Loizou I",
 "barcode": "0697045159994",
@@ -182407,7 +182391,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Collistar Unbox Your Confidence Body Gift Set",
-"price": 43.88,
+"price": 36.14,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/collistar-unbox-your-confidence-body-gift-set",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/56ae332e-5bef-48ed-b140-14d89db4e4a6/bea54e69-abce-4880-a3ef-899f305c34c9.png",
