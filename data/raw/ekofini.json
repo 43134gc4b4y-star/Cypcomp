@@ -1,6 +1,6 @@
 {
 "source": "ekofini",
-"fetched_at": "2026-12-16T17:48:09+00:00",
+"fetched_at": "2026-12-17T14:11:17+00:00",
 "offers": [
 {
 "source": "ekofini",
@@ -14,7 +14,7 @@
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
 "producer_price": 1.8,
@@ -26,14 +26,14 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Bananas 1 kg",
-"price": 1.64,
+"price": 1.59,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
 "producer_price": 0.8,
@@ -52,10 +52,10 @@
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 2.45,
+"producer_price": 2.58,
 "greek": "Φασολάκι"
 }
 },
@@ -64,17 +64,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Broccoli 1 kg",
-"price": 4.78,
+"price": 4.4,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 2.7,
+"producer_price": 2.63,
 "greek": "Μπρόκολο"
 }
 },
@@ -83,17 +83,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Cabbage 1 kg",
-"price": 1.2,
+"price": 1.15,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 0.69,
+"producer_price": 0.65,
 "greek": "Κραμπί λευκό"
 }
 },
@@ -102,17 +102,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Carrots 1 kg",
-"price": 1.12,
+"price": 1.08,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 0.65,
+"producer_price": 0.67,
 "greek": "Καρότα"
 }
 },
@@ -121,17 +121,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Cauliflower 1 kg",
-"price": 1.95,
+"price": 2.55,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 1.4,
+"producer_price": 1.61,
 "greek": "Κουνουπίδι"
 }
 },
@@ -140,17 +140,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Cherry tomatoes 1 kg",
-"price": 4.84,
+"price": 4.49,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 2.49,
+"producer_price": 2.65,
 "greek": "Τομάτες cherry"
 }
 },
@@ -159,17 +159,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Cucumbers 1 kg",
-"price": 5.53,
+"price": 5.09,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 4.47,
+"producer_price": 3.97,
 "greek": "Αγγούρι"
 }
 },
@@ -178,17 +178,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Aubergines 1 kg",
-"price": 3.38,
+"price": 3.17,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 2.01,
+"producer_price": 2.02,
 "greek": "Μελιντζάνες μαύρες"
 }
 },
@@ -197,17 +197,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Onions 1 kg",
-"price": 1.35,
+"price": 1.26,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 0.9,
+"producer_price": 0.85,
 "greek": "Κρεμμύδια κεφαλές"
 }
 },
@@ -223,10 +223,10 @@
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 2.52,
+"producer_price": 2.58,
 "greek": "Πιπεριές πράσινες"
 }
 },
@@ -235,14 +235,14 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Potatoes 1 kg",
-"price": 1.54,
+"price": 1.42,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
 "producer_price": 1.03,
@@ -254,17 +254,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Strawberries 1 kg",
-"price": 12.93,
+"price": 13.11,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 9.2,
+"producer_price": 9.1,
 "greek": "Φράουλες πεδινής"
 }
 },
@@ -273,14 +273,14 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Sweet potatoes 1 kg",
-"price": 2.03,
+"price": 2.01,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
 "producer_price": 1.0,
@@ -292,17 +292,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Tomatoes 1 kg",
-"price": 2.62,
+"price": 2.6,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 1.49,
+"producer_price": 1.53,
 "greek": "Τομάτες"
 }
 },
@@ -311,17 +311,17 @@
 "side": "S",
 "store": "South supermarkets average (e-kofini, gov.)",
 "name": "Courgettes 1 kg",
-"price": 5.82,
+"price": 5.68,
 "currency": "EUR",
 "url": "https://my.e-kofini.gov.cy/reports/daily-price",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average supermarket price, 14/12/2026",
+"town": "Average supermarket price, 17/12/2026",
 "maps": "",
 "extra": {
-"producer_price": 4.2,
+"producer_price": 4.38,
 "greek": "Κολοκυθάκι μαύρο"
 }
 }
