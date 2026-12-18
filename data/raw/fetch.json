@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-18T10:06:28+00:00",
+"fetched_at": "2026-12-18T10:19:29+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -49767,7 +49767,7 @@
 "side": "S",
 "store": "Pharmacy Chloe Philippou - Nicosia",
 "name": "Sana Voce Gola  Erba Vita  Throat Spray 30Ml",
-"price": 13.14,
+"price": 12.45,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/sana-voce-gola-erba-vita-throat-spray-30ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/f7dd8cb4-b955-4a3e-9df6-1183c40be44a.jpg",
@@ -50789,7 +50789,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Papaellinas",
 "name": "Aderma Exomega Control Gel Foaming Gel Body & Face 500ml",
 "price": 17.5,
 "currency": "EUR",
@@ -50799,7 +50799,7 @@
 "barcode": "3282770110203",
 "product_id": "gtin-3282770110203",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -53557,7 +53557,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
+"store": "Pharmacy VTC",
 "name": "Parex Style 11829034",
 "price": 20.0,
 "currency": "EUR",
@@ -53567,7 +53567,7 @@
 "barcode": "",
 "product_id": "https://fetch.com.cy/p/parex-style-11829034",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
 "extra": {}
 },
 {
@@ -54160,22 +54160,6 @@
 "product_id": "gtin-5205962008834",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Michaella+Tsopani+Pharmacy+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
-"name": "Old Spice Captain Deodorant Body Spray 150Ml",
-"price": 5.5,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/old-spice-captain-deodorant-body-spray-150ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/390898b3-0869-4e8d-a2cd-6771a8323534.jpg",
-"category": "Deodorants",
-"barcode": "8001090962966",
-"product_id": "gtin-8001090962966",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 },
 {
@@ -54901,7 +54885,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Andrea Varda",
+"store": "Pharmacy Papaellinas",
 "name": "Origins Plantscription Anti Aging Power Eye Cream, 15Ml",
 "price": 47.6,
 "currency": "EUR",
@@ -54911,7 +54895,7 @@
 "barcode": "717334200104",
 "product_id": "gtin-717334200104",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -55040,22 +55024,6 @@
 "product_id": "gtin-4751030833750",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
-"name": "Snails Hair & Body Glitter Gold",
-"price": 9.9,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/snails-hair-body-glitter-gold",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/ad323117-7924-4ec6-9388-79e41ec60232.png",
-"category": "Body Care",
-"barcode": "5200384501628",
-"product_id": "gtin-5200384501628",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 },
 {
@@ -55271,7 +55239,7 @@
 "side": "S",
 "store": "Pharmacy Vasilina Perissiou",
 "name": "Collistar Idroattiva+ Deep Moisturizing Skincare Promo Set",
-"price": 42.9,
+"price": 34.53,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/collistar-idroattiva-deep-moisturizing-skincare-promo-set",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/4a4c2465-12c0-4d6f-a02a-688468d0717d/30ab749f-a4d2-4f01-8903-ba1056c067d0.jpg",
@@ -55872,22 +55840,6 @@
 "product_id": "gtin-5201641690215",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Cheap Basket Supermarket - Larnaca",
-"name": "WASA crispy rye bread 230g - Fibre",
-"price": 3.18,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/wasa-crispy-rye-bread-230g-fibre",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/05/68601472-77b1-43ba-8b9c-6001d6b334db.jpg",
-"category": "Bread & Bakery",
-"barcode": "7300400117852",
-"product_id": "gtin-7300400117852",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Cheap+Basket+Supermarket+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -79493,7 +79445,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Xenios Xenophontos Pharmacy",
 "name": "Apivita Pastilles Blackberry & Propolis for Throat Comfort 45g",
 "price": 4.69,
 "currency": "EUR",
@@ -79503,7 +79455,7 @@
 "barcode": "5201279069872",
 "product_id": "gtin-5201279069872",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Xenios+Xenophontos+Pharmacy+Cyprus",
 "extra": {}
 },
 {
@@ -80437,7 +80389,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy IZK - Larnaca",
+"store": "Pharmacy Liza & Victoria Varelia’s",
 "name": "Korres Renewing Body Cleanser Vanilla Cinnamon 250 Ml Set 1+1",
 "price": 7.5,
 "currency": "EUR",
@@ -80447,7 +80399,7 @@
 "barcode": "5203069109140",
 "product_id": "gtin-5203069109140",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+IZK+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
 "extra": {}
 },
 {
