@@ -1,24 +1,24 @@
 {
 "source": "observatory",
-"fetched_at": "2026-12-17T10:06:59+00:00",
+"fetched_at": "2026-12-18T09:53:08+00:00",
 "offers": [
 {
 "source": "observatory",
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Lamb 1 kg",
-"price": 14.51,
+"price": 15.0,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €10.50)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €10.50)",
 "maps": "",
 "extra": {
 "lowest": 10.5,
-"highest": 39.52
+"highest": 38.88
 }
 },
 {
@@ -26,18 +26,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Beef (boneless) 1 kg",
-"price": 17.0,
+"price": 16.43,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €13.61)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €13.11)",
 "maps": "",
 "extra": {
-"lowest": 13.61,
-"highest": 27.78
+"lowest": 13.11,
+"highest": 26.19
 }
 },
 {
@@ -45,18 +45,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Beef mince 1 kg",
-"price": 11.94,
+"price": 12.25,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €5.99)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €6.22)",
 "maps": "",
 "extra": {
-"lowest": 5.99,
-"highest": 28.6
+"lowest": 6.22,
+"highest": 25.65
 }
 },
 {
@@ -64,18 +64,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Whole chicken 1 kg",
-"price": 3.81,
+"price": 4.0,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €3.00)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €3.00)",
 "maps": "",
 "extra": {
 "lowest": 3.0,
-"highest": 8.87
+"highest": 8.68
 }
 },
 {
@@ -83,18 +83,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Chicken breast fillet 1 kg",
-"price": 7.44,
+"price": 7.75,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €2.62)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €2.62)",
 "maps": "",
 "extra": {
 "lowest": 2.62,
-"highest": 14.88
+"highest": 13.5
 }
 },
 {
@@ -102,18 +102,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Pork chops 1 kg",
-"price": 4.52,
+"price": 4.68,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €2.57)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €2.92)",
 "maps": "",
 "extra": {
-"lowest": 2.57,
-"highest": 12.37
+"lowest": 2.92,
+"highest": 10.69
 }
 },
 {
@@ -121,18 +121,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Pork mince 1 kg",
-"price": 5.22,
+"price": 5.25,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €3.08)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €3.10)",
 "maps": "",
 "extra": {
-"lowest": 3.08,
-"highest": 9.35
+"lowest": 3.1,
+"highest": 15.21
 }
 },
 {
@@ -140,18 +140,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Cucumbers (greenhouse) 1 kg",
-"price": 1.93,
+"price": 2.44,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €0.48)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €0.47)",
 "maps": "",
 "extra": {
-"lowest": 0.48,
-"highest": 3.59
+"lowest": 0.47,
+"highest": 4.53
 }
 },
 {
@@ -159,18 +159,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Cucumbers 1 kg",
-"price": 2.87,
+"price": 3.13,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €2.04)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €1.95)",
 "maps": "",
 "extra": {
-"lowest": 2.04,
-"highest": 5.06
+"lowest": 1.95,
+"highest": 5.21
 }
 },
 {
@@ -178,18 +178,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Tomatoes 1 kg",
-"price": 3.2,
+"price": 3.09,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €1.57)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €1.48)",
 "maps": "",
 "extra": {
-"lowest": 1.57,
-"highest": 4.97
+"lowest": 1.48,
+"highest": 6.25
 }
 },
 {
@@ -197,18 +197,18 @@
 "side": "S",
 "store": "South Cyprus average (gov. price report)",
 "name": "Potatoes 1 kg",
-"price": 1.89,
+"price": 1.79,
 "currency": "EUR",
-"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_october_2026.pdf",
+"url": "https://consumer.gov.cy/assets/modules/wnp/articles/202601/291/docs/paratiritirio_november_2026.pdf",
 "image": "",
 "category": "Fresh",
 "barcode": "",
 "product_id": "",
-"town": "Average of ~400 shops, Oct 2026 (lowest €0.96)",
+"town": "Average of ~400 shops, Nov 2026 (lowest €0.91)",
 "maps": "",
 "extra": {
-"lowest": 0.96,
-"highest": 5.8
+"lowest": 0.91,
+"highest": 7.69
 }
 }
 ]
