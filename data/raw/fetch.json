@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-20T11:48:55+00:00",
+"fetched_at": "2026-12-20T09:41:05+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -236336,6 +236336,54 @@
 "product_id": "gtin-5203069138423",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
+"name": "Ecolife Insulated Coffee Mug 360 ml",
+"price": 19.5,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/ecolife-insulated-coffee-mug-360-ml",
+"image": "https://epharmadora.com/files/products/ebe2e57b3fdf539569e09d6444d0ede6.png",
+"category": "Pharmacy Epharmadora by P.G Loizou I",
+"barcode": "",
+"product_id": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/ecolife-insulated-coffee-mug-360-ml",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Andria Neocleous - Kato Polemidia",
+"name": "Vichy Beaute Routine Liftactiv Offer Package With Supreme Day Cream Normal / Combination Skin 50ml &? Liftactiv Supreme Night 15ml & Liftactiv Glyco-C Night Peel Anti-Aging Ampoule 2ml",
+"price": 36.7,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-andria-neocleous-kato-polemidia/p/vichy-beaute-routine-liftactiv-offer-package-with-supreme-day-cream-normal-combination-skin-50ml-liftactiv-supreme-night-15ml-liftactiv-glyco-c-night-peel-anti-aging-ampoule-2ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/ecfcdd26-f122-43cf-9b6f-3f1e33b57098.jpg",
+"category": "Pharmacy Andria Neocleous - Kato Polemidia",
+"barcode": "5201100547661",
+"product_id": "gtin-5201100547661",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andria+Neocleous+-+Kato+Polemidia+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "MAS supermarket Panagiotis Charalambous",
+"name": "ENERGIZER ALKALINE POWER BATTERIES D TWIN PACK",
+"price": 4.09,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/energizer-type-d-alkaline-power-batteries-pack-of-2",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/fbc392a8-49be-4f29-8cf3-a0e8f3b35a9d.jpg",
+"category": "Batteries & Chargers",
+"barcode": "7638900297331",
+"product_id": "gtin-7638900297331",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=MAS+supermarket+Panagiotis+Charalambous+Cyprus",
 "extra": {}
 }
 ]
