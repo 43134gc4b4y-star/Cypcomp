@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-19T09:30:43+00:00",
+"fetched_at": "2026-12-20T09:54:15+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -1557,9 +1557,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Stamatogianni",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Ferroboost Iron Supplement 30 Capsules – Iron & Energy Support",
-"price": 19.8,
+"price": 19.35,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/ferro-boost-iron-30caps",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/fa057637-4f67-4fb2-980a-bd4e76f93335.webp",
@@ -1567,7 +1567,7 @@
 "barcode": "5200142000189",
 "product_id": "gtin-5200142000189",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
 "extra": {}
 },
 {
@@ -7701,7 +7701,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy All 4 You",
+"store": "Pharmacy Eleni Kiza",
 "name": "Easyvit Easyfishoil Q X 30 Chewable Gel Form",
 "price": 18.95,
 "currency": "EUR",
@@ -7711,7 +7711,7 @@
 "barcode": "8682792377168",
 "product_id": "gtin-8682792377168",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+All+4+You+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Kiza+Cyprus",
 "extra": {}
 },
 {
@@ -235536,6 +235536,54 @@
 "product_id": "gtin-5203069092350",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Papaellinas",
+"name": "Clarins Sun Spray Body Care Lotion Very High Protection Spf 50 5 Oz Skin Care Spf50+ 150Ml",
+"price": 29.6,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-papaellinas/p/clarins-sun-spray-body-care-lotion-very-high-protection-spf-50-5-oz-skin-care-spf50-150ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/226a1a0e-21dc-4827-b822-b50d142a221d.jpg",
+"category": "Pharmacy Papaellinas",
+"barcode": "3666057217364",
+"product_id": "gtin-3666057217364",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Michael - Limassol",
+"name": "Power Health Multi Stevia Multivitamins Efferv. Tablets X24",
+"price": 9.85,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/power-health-multi-stevia-multivitamins-efferv-tablets-x24",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/149d8f21-6605-4fd6-ab3f-54bc5d809fe1.jpg",
+"category": "Pharmacy Eleni Michael - Limassol",
+"barcode": "5200321010107",
+"product_id": "gtin-5200321010107",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Michael - Limassol",
+"name": "Oral B Precision Clean X4 Brush Heads",
+"price": 29.75,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/oral-b-precision-clean-x4-brush-heads",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/274c6d64-625d-47de-bcca-e6686b158a21.jpeg",
+"category": "Pharmacy Eleni Michael - Limassol",
+"barcode": "4210201848233",
+"product_id": "gtin-4210201848233",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 }
 ]
