@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-21T11:04:58+00:00",
+"fetched_at": "2026-12-21T11:57:40+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -52405,22 +52405,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Stamatogianni",
-"name": "Lady Venezia Hand Cream Cocco Coconut Scent 65Ml",
-"price": 5.5,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-stamatogianni/p/lady-venezia-hand-cream-coconut-65ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/d5dac96f-f009-471d-9d2a-cdec91996e3e.jpg",
-"category": "Hand Creams",
-"barcode": "8055728243484",
-"product_id": "gtin-8055728243484",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Nektaria Konstantinou - Lakatamia",
 "name": "Korres Renewing Body Care Cleanser Sea Lavender Shower Gel With Sea Lavender Scent, 250Ml",
 "price": 6.88,
@@ -54005,7 +53989,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Tania Argyrou",
 "name": "Chicco Physioforma Dual Soft Pacifier 0-2m 1s",
 "price": 9.99,
 "currency": "EUR",
@@ -54015,7 +53999,7 @@
 "barcode": "8058664176366",
 "product_id": "gtin-8058664176366",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Tania+Argyrou+Cyprus",
 "extra": {}
 },
 {
@@ -88037,22 +88021,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Stamatogianni",
-"name": "Lady Venezia Moisturizing Hand Cream Nepoli & Gardelia 65Ml",
-"price": 5.5,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-stamatogianni/p/lady-venezia-moisturizing-hand-cream-nepoli-gardelia-65ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/58ddacb2-0cde-4b51-8c52-c400a0fb62f0.png",
-"category": "Hand Creams",
-"barcode": "8055728243521",
-"product_id": "gtin-8055728243521",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Chloe Philippou - Nicosia",
 "name": "Leciel Ultra Growth Nail Polish 12ml",
 "price": 15.39,
@@ -89479,7 +89447,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Dove Advanced Care Go Fresh Roll-On 50ml",
-"price": 2.65,
+"price": 3.05,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/dove-advanced-care-go-fresh-roll-on-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/78d3b7ae-f632-41d6-9116-4d89bda331be/8c1317c1-f674-4c49-9cde-5e4226b59c56.jpg",
@@ -91952,22 +91920,6 @@
 "product_id": "gtin-5290061030756",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Cheap+Basket+Supermarket+-+Larnaca+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Hugo Boss Deep Red Edp 50Ml",
-"price": 55.25,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/hugo-boss-deep-red-edp-50ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/832fbc72-ee07-46ca-84e4-619229c2b299.jpg",
-"category": "Eau de Parfum",
-"barcode": "737052683522",
-"product_id": "gtin-737052683522",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -114101,22 +114053,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Orthomol Immun Pro Powder 30+30Caps Sachets",
-"price": 67.45,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/orthomol-immun-pro-powder-3030caps-sachets",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/3e7b7e61-5171-4089-a4f6-1a8215502a2d.jpg",
-"category": "Supplements",
-"barcode": "4260022691082",
-"product_id": "gtin-4260022691082",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Cheap Basket Supermarket - Larnaca",
 "name": "Klinex Power Foam For Toilet Basin Bathtub 435Ml - Floral Fresh Cheap Basket Cleaning",
 "price": 4.49,
@@ -117376,22 +117312,6 @@
 "product_id": "gtin-5207212000179",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chloe+Philippou+-+Nicosia+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Eleni Stamatogianni",
-"name": "Lady Venezia Hand Cream Ambra & Gelsomino Amber And Jasmine Scent 65Ml",
-"price": 5.5,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-eleni-stamatogianni/p/lady-venezia-hand-cream-amber-jasmine-65ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/17ceee10-0d32-42e0-8da8-d4d129aacade.png",
-"category": "Hand Creams",
-"barcode": "8055728243514",
-"product_id": "gtin-8055728243514",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
 "extra": {}
 },
 {
@@ -141001,7 +140921,7 @@
 "name": "VASELINE INTENSIVE CARE COCOA RADIANT BODY LOTION 200ML",
 "price": 2.99,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/cheap-basket-supermarket-larnaca/p/vaseline-intensive-care-cocoa-radiant-body-lotion-200ml",
+"url": "https://fetch.com.cy/p/vaseline-intensive-care-cocoa-radiant-body-lotion-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/d3b3dbf2-4879-4507-b6b5-a18490d29fcb.jpg",
 "category": "Body Lotions",
 "barcode": "8712561483094",
@@ -145753,7 +145673,7 @@
 "name": "Power Of Nature Platinum Range Ashwagandha Ksm-66 400 Milligrams, 30Caps",
 "price": 23.85,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/e-f-pharmacy-fragkiskos-marios-triantafyllou/p/power-of-nature-platinum-range-ashwagandha-ksm-66-400-milligrams-30caps",
+"url": "https://fetch.com.cy/p/power-of-nature-platinum-range-ashwagandha-ksm-66-400-milligrams-30caps",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/06/9e9a9b04-1b3f-41e0-9703-92b2d92c66eb.jpg",
 "category": "Supplements",
 "barcode": "5200321016215",
