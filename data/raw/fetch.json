@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-21T10:51:26+00:00",
+"fetched_at": "2026-12-22T10:43:29+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -22176,22 +22176,6 @@
 "product_id": "gtin-5203036000081",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Mini Market - Olympic Residence - Limassol",
-"name": "BLACK TEA HORNIMANS 25 TEABAGS",
-"price": 2.09,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/black-tea-hornimans-25-teabags",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/bd181cf1-2745-4e5d-9761-c0b2fa859701.jpg",
-"category": "Tea",
-"barcode": "6291101131272",
-"product_id": "gtin-6291101131272",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Mini+Market+-+Olympic+Residence+-+Limassol+Cyprus",
 "extra": {}
 },
 {
@@ -56135,9 +56119,9 @@
 "side": "S",
 "store": "Pharmacy Antzelina - Larnaca",
 "name": "Lorvenn Color 6.77 Blonde Dark Brown Deep 50Ml",
-"price": 9.8,
+"price": 9.58,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-antzelina-larnaca/p/lorvenn-color-677-blonde-dark-brown-deep-50ml",
+"url": "https://fetch.com.cy/p/lorvenn-color-677-blonde-dark-brown-deep-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/962caf1b-8932-4e1f-afa2-1273ae7031b5.jpg",
 "category": "Bath & Shower Products",
 "barcode": "5201641709931",
