@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-25T10:47:36+00:00",
+"fetched_at": "2026-12-26T10:28:42+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -405,17 +405,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Zenon & Papaellinas",
 "name": "Vitis Baby 0+ Toothpaste 30ml",
-"price": 12.5,
+"price": 10.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/vitis-baby-0-toothpaste-30ml",
+"url": "https://fetch.com.cy/p/vitis-baby-0-toothpaste-30ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/5ac8dc2c-e679-486b-9987-c15e79c00c6c.jpg",
 "category": "Toothpastes",
 "barcode": "8427426054523",
 "product_id": "gtin-8427426054523",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -661,9 +661,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Magda Papadopoulou",
+"store": "Pharmacy Andrea Varda",
 "name": "Yogi Turmeric, Teabags, 17",
-"price": 3.8,
+"price": 3.18,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/yogi-turmeric-teabags-17",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/5bc0f67e-40f5-4554-9dce-b1118158875c.jpg",
@@ -671,7 +671,7 @@
 "barcode": "4012824404168",
 "product_id": "gtin-4012824404168",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Magda+Papadopoulou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
 "extra": {}
 },
 {
@@ -1045,7 +1045,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Karamanidou",
 "name": "Elizabeth Arden, White Tea Eau Florale Eau De Toilette 50Ml",
 "price": 35.19,
 "currency": "EUR",
@@ -1055,7 +1055,7 @@
 "barcode": "85805260163",
 "product_id": "gtin-85805260163",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -1317,17 +1317,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Chara Nicolaou Mega Cross Platy",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Collistar Cleansing Make Up Remover Micellar Water Face-Eyes-Lips Comfort & Detox 400ml",
 "price": 32.9,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-chara-nicolaou-mega-cross-platy/p/collistar-cleansing-make-up-remover-micellar-water-face-eyes-lips-comfort-detox-400ml",
+"url": "https://fetch.com.cy/p/collistar-cleansing-make-up-remover-micellar-water-face-eyes-lips-comfort-detox-400ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/a1e0bc3c-a177-413c-9eaf-5ec537a639a0.jpg",
 "category": "Makeup Removers",
 "barcode": "8015150219006",
 "product_id": "gtin-8015150219006",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chara+Nicolaou+Mega+Cross+Platy+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -1783,7 +1783,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Gucci Bloom Eau De Parfum 50ml",
-"price": 118.0,
+"price": 109.48,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/gucci-bloom-eau-de-parfum-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/002a7642-c8d9-4bab-bb74-bf7ea8394435.jpg",
@@ -2119,7 +2119,7 @@
 "side": "S",
 "store": "Pharmacy Liza & Victoria Varelia’s",
 "name": "Bioderma Pigmentbio Night Renewer Brightening Overnight Care For Dark Spots & Sensitive Skin 50ml",
-"price": 35.2,
+"price": 33.76,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/bioderma-pigmentbio-night-renewer-brightening-overnight-care-for-dark-spots-sensitive-skin-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/e9d8c320-1326-4fa4-83b3-98c04a12400c.jpg",
@@ -2325,17 +2325,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Karamanidou",
 "name": "Nivea Visage Q10 Plus81287 Cream 50Ml",
 "price": 14.99,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/nivea-visage-q10-plus81287-cream-50ml",
+"url": "https://fetch.com.cy/p/nivea-visage-q10-plus81287-cream-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/7a73e3a5-d734-42bc-bba8-8c2b006b18fb.jpg",
 "category": "Facial Creams",
 "barcode": "4005808179473",
 "product_id": "gtin-4005808179473",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -2377,7 +2377,7 @@
 "name": "Salus Floradix Liquid Iron 10X 20 Solgar",
 "price": 21.06,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ktenas-strovolos/p/power-health-floradix-liquid-iron-supplement-formula-10-x-20ml",
+"url": "https://fetch.com.cy/p/power-health-floradix-liquid-iron-supplement-formula-10-x-20ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/11e86529-61f9-4661-b20b-1bea3e08db0a.jpg",
 "category": "Vitamins & Supplements",
 "barcode": "4004148047305",
@@ -2501,9 +2501,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Eleni Michael - Limassol",
+"store": "Pharmacy Zenon & Papaellinas",
 "name": "Vitamin C 1500Mg Mango Sapiens X 20 Eff Tabs",
-"price": 8.99,
+"price": 7.19,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/vitamin-c-1500mg-mango-sapiens-x-20-eff-tabs",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/04/b05de75e-a940-4492-9544-508b7ce5e54f.webp",
@@ -2511,7 +2511,7 @@
 "barcode": "5292935003019",
 "product_id": "gtin-5292935003019",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -2647,7 +2647,7 @@
 "side": "S",
 "store": "Pharmacy Andria Neocleous - Kato Polemidia",
 "name": "Ariana Grande Ari Eau De Parfum 100ml",
-"price": 64.52,
+"price": 60.72,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/ariana-grande-ari-eau-de-parfum-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/6e6e9aaa-732e-4609-962f-8a5c39b45ecb.jpg",
@@ -2743,7 +2743,7 @@
 "side": "S",
 "store": "Pharmacy Nektaria Konstantinou - Lakatamia",
 "name": "Pro Biolyte Electrolytes 10 Sachets",
-"price": 10.17,
+"price": 10.16,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/pro-biolyte-electrolytes-10-sachets",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/508cad5b-0a65-4dab-ba14-6fb96f587e83.jpg",
@@ -2885,9 +2885,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Antzelina - Larnaca",
+"store": "Pharmacy Zenon & Papaellinas",
 "name": "Scholl Running Insole L",
-"price": 16.49,
+"price": 13.19,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/scholl-everyday-insoles-air-cushion-2pcs",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/95f9feec-d3e7-43b8-8d16-69e60cabaad3.webp",
@@ -2895,7 +2895,7 @@
 "barcode": "5056585804019",
 "product_id": "gtin-5056585804019",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -3141,7 +3141,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Karamanidou",
 "name": "Jimmy Choo Man Blue Eau De Toilette 100Ml",
 "price": 76.8,
 "currency": "EUR",
@@ -3151,7 +3151,7 @@
 "barcode": "3386460067508",
 "product_id": "gtin-3386460067508",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -3351,7 +3351,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "HEALTH PRO Stress, Dietary Supplement For The Normal Functioning Of The Nervous System 30caps",
-"price": 11.73,
+"price": 9.6,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/health-pro-stress-dietary-supplement-for-the-normal-functioning-of-the-nervous-system-30caps",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/ffb422b9-5b31-4551-a7b0-1994f00bfe1c.jpg",
@@ -3477,7 +3477,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Andrea Varda",
 "name": "Sigg - Sigg Wmb One Batman Blue 0.6L",
 "price": 24.22,
 "currency": "EUR",
@@ -3487,7 +3487,7 @@
 "barcode": "7630135603529",
 "product_id": "gtin-7630135603529",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
 "extra": {}
 },
 {
@@ -3717,7 +3717,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Elina Tsielepi",
+"store": "Pharmacy Zenon & Papaellinas",
 "name": "Oral B Frozen Refills X2 kids toothbrush",
 "price": 16.36,
 "currency": "EUR",
@@ -3727,7 +3727,7 @@
 "barcode": "4210201154723",
 "product_id": "gtin-4210201154723",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elina+Tsielepi+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -4039,7 +4039,7 @@
 "side": "S",
 "store": "Pharmacy VTC",
 "name": "Frisolac Comfort No1 Powdered Milk for Infants with Gastroesophageal Reflux or Constipation up to 6 Months 400gr",
-"price": 17.14,
+"price": 15.65,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/frisolac-comfort-400gr-baby-milk",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/06d896b7-9ad2-4409-8c11-2f786cab6b50.webp",
@@ -4389,7 +4389,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Zenon & Georgia Zenonos",
 "name": "NIVEA SOFT MOISTURIZING CREAM 200ML",
 "price": 4.83,
 "currency": "EUR",
@@ -4399,13 +4399,13 @@
 "barcode": "4005900008268",
 "product_id": "gtin-4005900008268",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Zenon+%26+Georgia+Zenonos+Cyprus",
 "extra": {}
 },
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Nektaria Konstantinou - Lakatamia",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Apivita Bee Sun Safe Hydra Fresh Tinted Face Gel-Cream Spf50 50ml",
 "price": 14.02,
 "currency": "EUR",
@@ -4415,7 +4415,7 @@
 "barcode": "5201279080174",
 "product_id": "gtin-5201279080174",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -4695,7 +4695,7 @@
 "side": "S",
 "store": "Pharmacy Elpida Petrou",
 "name": "Almiron 1 Powder Baby Milk 0-6m 400g",
-"price": 10.9,
+"price": 9.2,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/almiron-1-powder-baby-milk-0-6m-400g",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/99f4427c-00f4-4123-83f1-ef3b186bd895.jpg",
@@ -4725,9 +4725,9 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Karamanidou",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Sani Sensitive Lady Discreet Pads Extra No.4 16 Pcs",
-"price": 6.8,
+"price": 5.44,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/sani-sensitive-lady-discreet-pads-extra-no4-16-pcs",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/7db73c61-a46c-45e2-ac6c-93f0c416e922.png",
@@ -4735,7 +4735,7 @@
 "barcode": "5201263865114",
 "product_id": "gtin-5201263865114",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -5287,7 +5287,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Elizabeth Arden Green Tea Eau De Parfum Spray For Women 100ml",
-"price": 44.85,
+"price": 35.88,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/elizabeth-arden-green-tea-eau-de-parfum-spray-for-women-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/071641dd-adf0-41fd-bec9-f31a7934265a/356f8874-5199-4093-81c6-4c389e8d8998.jpg",
@@ -5557,17 +5557,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Andrea Varda",
+"store": "Pharmacy Eleni Mamilou",
 "name": "Huggies Little Swimmers Diapers 3-4 7-15kg 12pcs",
-"price": 6.98,
+"price": 5.58,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-andrea-varda/p/dettol-antiseptic-antibacterial-disinfectant-liquid-for-surfaces-500ml",
+"url": "https://fetch.com.cy/p/dettol-antiseptic-antibacterial-disinfectant-liquid-for-surfaces-500ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/11/68516749ae661289036896.jpeg",
 "category": "Diapers",
 "barcode": "36000183399",
 "product_id": "gtin-36000183399",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Mamilou+Cyprus",
 "extra": {}
 },
 {
@@ -5575,7 +5575,7 @@
 "side": "S",
 "store": "Pharmacy Christina Nikiforou - Limassol",
 "name": "Elgydium Eludril Ortho Mouthwash For People With Alcohol-Free Orthodontic Appliances, 500Ml",
-"price": 11.9,
+"price": 10.31,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/elgydium-eludril-ortho-alcoholfree-daily-mouthwash-500ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/6cd0d6f4-5c3b-4f5c-b516-36ceb595c2a3.png",
@@ -5941,7 +5941,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Karamanidou",
 "name": "Jimmy Choo Urban Hero Gold Edition Eau De Parfum 50Ml",
 "price": 48.8,
 "currency": "EUR",
@@ -5951,7 +5951,7 @@
 "barcode": "3386460127073",
 "product_id": "gtin-3386460127073",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -6597,7 +6597,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Papaellinas",
+"store": "Pharmacy Andrea Varda",
 "name": "Clarins Unisex Bath & Body Partner Stretch Mark Expert Cream 5.9 Oz Bath & Body",
 "price": 47.2,
 "currency": "EUR",
@@ -6607,7 +6607,7 @@
 "barcode": "3380810277807",
 "product_id": "gtin-3380810277807",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andrea+Varda+Cyprus",
 "extra": {}
 },
 {
@@ -6965,17 +6965,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy VTC",
+"store": "Pharmacy Karamanidou",
 "name": "Lorenay Barbie Battery Operated Toothbrush",
-"price": 15.21,
+"price": 13.9,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-vtc/p/lorenay-barbie-battery-operated-toothbrush",
+"url": "https://fetch.com.cy/p/lorenay-barbie-battery-operated-toothbrush",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/02/8e9c6879-d804-45c5-8cdd-09fab290d710.jpg",
 "category": "Toothbrushes",
 "barcode": "8412428020430",
 "product_id": "gtin-8412428020430",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+VTC+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Karamanidou+Cyprus",
 "extra": {}
 },
 {
@@ -7511,7 +7511,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Davidoff Cool Water Set Men Eau De Toilette 40ml + Shower Gel 50ml + After Shave Balm 50ml",
-"price": 55.2,
+"price": 44.16,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/davidoff-cool-water-set-men-eau-de-toilette-40ml-shower-gel-50ml-after-shave-balm-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/594d4be0-e57b-4861-8d4d-f74c646dfd9d.jpg",
@@ -8023,7 +8023,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Dalon Body Mist Glow Me 100Ml",
-"price": 5.72,
+"price": 5.38,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/dalon-body-mist-glow-me-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/1967a432-43f7-43dd-baf8-dd4083d48b18.png",
@@ -8409,7 +8409,7 @@
 "name": "Philips Avent Ultra Soft Pacifier 6-18M Blue Baby Essential Product x2",
 "price": 11.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-georgia-georgiou-larnaca/p/philips-avent-ultra-soft-pacifier-6-18m-blue-baby-essential-product-x2",
+"url": "https://fetch.com.cy/p/philips-avent-ultra-soft-pacifier-6-18m-blue-baby-essential-product-x2",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/d6bffb5d-daee-4b8b-a76f-660312a42d33.jpg",
 "category": "Pacifiers",
 "barcode": "8710103938774",

@@ -1,6 +1,6 @@
 {
 "source": "ekalathi",
-"fetched_at": "2026-12-25T10:23:42+00:00",
+"fetched_at": "2026-12-26T09:50:38+00:00",
 "offers": [
 {
 "source": "ekalathi",
@@ -3434,10 +3434,10 @@
 "category": "FLOUR",
 "barcode": "",
 "product_id": "1166",
-"town": "AlphaMega Λάρνακα Κεντρικό",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.924278,33.617111",
+"town": "AlphaMega Κάψαλος",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.700889,33.029611",
 "extra": {
-"address": "Λεωφ. Γιάννου Κρανιδιώτη 20-22 Γ, 6045 Λάρνακα",
+"address": "Αγίας Φυλάξεως 191, 3083 Κάψαλος, Λεμεσός",
 "offer": true
 }
 },
@@ -3605,10 +3605,10 @@
 "category": "FLOUR",
 "barcode": "",
 "product_id": "1159",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -3985,10 +3985,10 @@
 "category": "BUSCUITS",
 "barcode": "",
 "product_id": "558",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -5961,10 +5961,10 @@
 "category": "PASTA AND PASTA SAUCES",
 "barcode": "",
 "product_id": "1054",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -6436,10 +6436,10 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "46",
-"town": "Ioannides Αγιοί Ομολογητές",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.161389,33.354500",
+"town": "Ioannides Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.116083,33.293500",
 "extra": {
-"address": "Σπετσών 22, Αγίοι Ομολογητές, 1082 Λευκωσία",
+"address": "Σποράδων 33, Ανθούπολη, 2303 Λακατάμια",
 "offer": false
 }
 },
@@ -6455,10 +6455,10 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "46",
-"town": "Ioannides Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.116083,33.293500",
+"town": "Ioannides Αγιοί Ομολογητές",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.161389,33.354500",
 "extra": {
-"address": "Σποράδων 33, Ανθούπολη, 2303 Λακατάμια",
+"address": "Σπετσών 22, Αγίοι Ομολογητές, 1082 Λευκωσία",
 "offer": false
 }
 },
@@ -9248,10 +9248,10 @@
 "category": "FRUIT AND VEGETABLE JUICES",
 "barcode": "",
 "product_id": "2148",
-"town": "WOLT MARKET Λευκωσία",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.168611,33.372083",
+"town": "WOLT MARKET Άγιος Αθανάσιος",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.705056,33.071361",
 "extra": {
-"address": "Γωνία Διγενή Ακρίτα 26/Μελετίου Μεταξάκι 4, 1055, Λευκωσία",
+"address": "Ιαπετου 38, Βιομηχανικη Αγιου Αθανασίου, 4101, Λεμεσος",
 "offer": true
 }
 },
@@ -9286,10 +9286,10 @@
 "category": "FRUIT AND VEGETABLE JUICES",
 "barcode": "",
 "product_id": "2148",
-"town": "WOLT MARKET Λεμεσός",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.680833,33.034222",
+"town": "WOLT MARKET Limassol West",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668917,32.996778",
 "extra": {
-"address": "Λεωφόρος Αρχιεπισκοπου  Λεοντιου 169, 3022, Λεμεσος",
+"address": "Δήλου 7, Πρώτη Βιομηχανική Λεμεσού, Λεμεσος, 3056",
 "offer": true
 }
 },
@@ -9324,10 +9324,10 @@
 "category": "FRUIT AND VEGETABLE JUICES",
 "barcode": "",
 "product_id": "2148",
-"town": "WOLT MARKET Limassol West",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668917,32.996778",
+"town": "WOLT MARKET Λευκωσία",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.168611,33.372083",
 "extra": {
-"address": "Δήλου 7, Πρώτη Βιομηχανική Λεμεσού, Λεμεσος, 3056",
+"address": "Γωνία Διγενή Ακρίτα 26/Μελετίου Μεταξάκι 4, 1055, Λευκωσία",
 "offer": true
 }
 },
@@ -9343,10 +9343,10 @@
 "category": "FRUIT AND VEGETABLE JUICES",
 "barcode": "",
 "product_id": "2148",
-"town": "WOLT MARKET Άγιος Αθανάσιος",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.705056,33.071361",
+"town": "WOLT MARKET Αμμόχωστος",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.041861,33.978083",
 "extra": {
-"address": "Ιαπετου 38, Βιομηχανικη Αγιου Αθανασίου, 4101, Λεμεσος",
+"address": "Λεωφόρος 1ης Απριλίου 49, Παραλιμνι, 5281, Αμμοχωστος",
 "offer": true
 }
 },
@@ -10483,29 +10483,10 @@
 "category": "CHEESE",
 "barcode": "",
 "product_id": "136",
-"town": "Sklavenitis Kings Avenue Mall",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.766250,32.413861",
+"town": "Sklavenitis Πάφος",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.788778,32.434056",
 "extra": {
-"address": "Λεωφόρος Τάφοι των Βασιλέων 2, 8046 Πάφος",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Sklavenitis",
-"name": "Arla Cream Cheese Natural 200g",
-"price": 1.6,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/136",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000136/10000136_thumb.png",
-"category": "CHEESE",
-"barcode": "",
-"product_id": "136",
-"town": "Sklavenitis Παραλίμνι",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.032611,33.981194",
-"extra": {
-"address": "1η Απριλίου,5280 Παραλίμνι",
+"address": "Λεωφόρος Ελλάδος & Ζαχαρία Τσαγκάρη 2, 8021 Πάφος",
 "offer": true
 }
 },
@@ -10559,10 +10540,29 @@
 "category": "CHEESE",
 "barcode": "",
 "product_id": "136",
-"town": "Sklavenitis Πάφος",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.788778,32.434056",
+"town": "Sklavenitis Kings Avenue Mall",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.766250,32.413861",
 "extra": {
-"address": "Λεωφόρος Ελλάδος & Ζαχαρία Τσαγκάρη 2, 8021 Πάφος",
+"address": "Λεωφόρος Τάφοι των Βασιλέων 2, 8046 Πάφος",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Sklavenitis",
+"name": "Arla Cream Cheese Natural 200g",
+"price": 1.6,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/136",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000136/10000136_thumb.png",
+"category": "CHEESE",
+"barcode": "",
+"product_id": "136",
+"town": "Sklavenitis Παραλίμνι",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.032611,33.981194",
+"extra": {
+"address": "1η Απριλίου,5280 Παραλίμνι",
 "offer": true
 }
 },
@@ -10768,10 +10768,10 @@
 "category": "CHEESE",
 "barcode": "",
 "product_id": "137",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -13732,86 +13732,10 @@
 "category": "POTATO / CORN / RICE CHIPS",
 "barcode": "",
 "product_id": "2043",
-"town": "LIDL Παραλίμνι",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.049417,33.976861",
-"extra": {
-"address": "Γεωργίου Γουρουνιά 145, 5281 Παραλίμνι",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Lidl",
-"name": "Pringles Original 165g",
-"price": 1.8,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2043",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
-"category": "POTATO / CORN / RICE CHIPS",
-"barcode": "",
-"product_id": "2043",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
-"extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Lidl",
-"name": "Pringles Original 165g",
-"price": 1.8,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2043",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
-"category": "POTATO / CORN / RICE CHIPS",
-"barcode": "",
-"product_id": "2043",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
-"extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Lidl",
-"name": "Pringles Original 165g",
-"price": 1.8,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2043",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
-"category": "POTATO / CORN / RICE CHIPS",
-"barcode": "",
-"product_id": "2043",
 "town": "LIDL Πάφος - Τάφοι Βασιλέων",
 "maps": "https://www.google.com/maps/search/?api=1&query=34.780778,32.406556",
 "extra": {
 "address": "Τάφοι των Βασιλέων 104,8015 Πάφος",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Lidl",
-"name": "Pringles Original 165g",
-"price": 1.8,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2043",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
-"category": "POTATO / CORN / RICE CHIPS",
-"barcode": "",
-"product_id": "2043",
-"town": "LIDL Λάρνακα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.935139,33.639111",
-"extra": {
-"address": "Φυλίρας1-7, 6059 Λάρνακα",
 "offer": false
 }
 },
@@ -13846,10 +13770,86 @@
 "category": "POTATO / CORN / RICE CHIPS",
 "barcode": "",
 "product_id": "2043",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"extra": {
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Lidl",
+"name": "Pringles Original 165g",
+"price": 1.8,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2043",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
+"category": "POTATO / CORN / RICE CHIPS",
+"barcode": "",
+"product_id": "2043",
+"town": "LIDL Λάρνακα",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.935139,33.639111",
+"extra": {
+"address": "Φυλίρας1-7, 6059 Λάρνακα",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Lidl",
+"name": "Pringles Original 165g",
+"price": 1.8,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2043",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
+"category": "POTATO / CORN / RICE CHIPS",
+"barcode": "",
+"product_id": "2043",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"extra": {
+"address": "Αξιού 81, 2311 Λακατάμια",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Lidl",
+"name": "Pringles Original 165g",
+"price": 1.8,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2043",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
+"category": "POTATO / CORN / RICE CHIPS",
+"barcode": "",
+"product_id": "2043",
 "town": "LIDL Παλλουριώτισσα",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.173028,33.383917",
 "extra": {
 "address": "Τζών Κένεντυ 79 & 81, 1046 Παλλουριώτισσα Λευκωσία",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Lidl",
+"name": "Pringles Original 165g",
+"price": 1.8,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2043",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002043/10002043_thumb.png",
+"category": "POTATO / CORN / RICE CHIPS",
+"barcode": "",
+"product_id": "2043",
+"town": "LIDL Παραλίμνι",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.049417,33.976861",
+"extra": {
+"address": "Γεωργίου Γουρουνιά 145, 5281 Παραλίμνι",
 "offer": false
 }
 },
@@ -17019,10 +17019,10 @@
 "category": "CHEESE",
 "barcode": "",
 "product_id": "247",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -18368,10 +18368,10 @@
 "category": "WATER",
 "barcode": "",
 "product_id": "2077",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -21826,10 +21826,10 @@
 "category": "HOUSEHOLD CLEANING PRODUCTS",
 "barcode": "",
 "product_id": "3343",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -22187,10 +22187,10 @@
 "category": "HOUSEHOLD CLEANING PRODUCTS",
 "barcode": "",
 "product_id": "3332",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -29293,6 +29293,25 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "12",
+"town": "MAS - KARSERAS Πολεμίδια",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.697333,33.010833",
+"extra": {
+"address": "Γιάννη Κρανιδιώτη 1, Κάτω Πολεμίδια 3110, Λεμεσός",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Mas - Karseras",
+"name": "Alambra Fresh Cyprus Milk Whole (Red) 2L",
+"price": 2.49,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/12",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000012/10000012_thumb.png",
+"category": "FRESH MILK",
+"barcode": "",
+"product_id": "12",
 "town": "MAS - KARSERAS Αγία Φύλα",
 "maps": "https://www.google.com/maps/search/?api=1&query=34.697278,33.010750",
 "extra": {
@@ -29312,10 +29331,10 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "12",
-"town": "Mas - Mary’s Veggies",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.688222,33.030917",
+"town": "Mas - Mary’s Market",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
 "extra": {
-"address": "Le Corbusier 47, (Naafi area) 3501 Λεμεσός",
+"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
 "offer": false
 }
 },
@@ -29331,10 +29350,10 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "12",
-"town": "Mas - Mary’s Market",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
+"town": "Mas - Mary’s Veggies",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.688222,33.030917",
 "extra": {
-"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
+"address": "Le Corbusier 47, (Naafi area) 3501 Λεμεσός",
 "offer": false
 }
 },
@@ -29373,25 +29392,6 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=35.177000,33.338222",
 "extra": {
 "address": "Αγίου Παύλου 70, Άγιος Παύλος 2363, Λευκωσία",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Mas - Μικροπολις",
-"name": "Alambra Fresh Cyprus Milk Whole (Red) 2L",
-"price": 2.49,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/12",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000012/10000012_thumb.png",
-"category": "FRESH MILK",
-"barcode": "",
-"product_id": "12",
-"town": "MAS - ΜΙΚΡΟΠΟΛΙΣ Παλιομέτοχο",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.133194,33.203583",
-"extra": {
-"address": "Λεωφόρος Αρχ.Μακαρίου 87,2682, Παλιομέτοχο,Λευκωσία",
 "offer": true
 }
 },
@@ -31516,25 +31516,6 @@
 "category": "COLD CUTS, PORK AND SAUSAGES",
 "barcode": "",
 "product_id": "816",
-"town": "WOLT MARKET Άγιος Αθανάσιος",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.705056,33.071361",
-"extra": {
-"address": "Ιαπετου 38, Βιομηχανικη Αγιου Αθανασίου, 4101, Λεμεσος",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Wolt Market",
-"name": "Grigoriou Loukanika Cypriot Thin Sausages 250g",
-"price": 2.55,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/816",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000816/10000816_thumb.png",
-"category": "COLD CUTS, PORK AND SAUSAGES",
-"barcode": "",
-"product_id": "816",
 "town": "WOLT MARKET Παρισσινός",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.154194,33.330972",
 "extra": {
@@ -31592,25 +31573,6 @@
 "category": "COLD CUTS, PORK AND SAUSAGES",
 "barcode": "",
 "product_id": "816",
-"town": "WOLT MARKET Λάρνακα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.915056,33.619500",
-"extra": {
-"address": "Θεσσαλονίκης 28, 6035, Λάρνακα",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Wolt Market",
-"name": "Grigoriou Loukanika Cypriot Thin Sausages 250g",
-"price": 2.55,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/816",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000816/10000816_thumb.png",
-"category": "COLD CUTS, PORK AND SAUSAGES",
-"barcode": "",
-"product_id": "816",
 "town": "WOLT MARKET Αμμόχωστος",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.041861,33.978083",
 "extra": {
@@ -31653,6 +31615,44 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=35.148444,33.392611",
 "extra": {
 "address": "Θεσσαλονίκης 9, 2122 Πλατύ Αγλαντζιάς",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Metro",
+"name": "Grigoriou Loukanika Cypriot Thin Sausages 250g",
+"price": 2.79,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/816",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000816/10000816_thumb.png",
+"category": "COLD CUTS, PORK AND SAUSAGES",
+"barcode": "",
+"product_id": "816",
+"town": "METRO Supermarket Λάρνακα",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
+"extra": {
+"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα ",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Metro",
+"name": "Grigoriou Loukanika Cypriot Thin Sausages 250g",
+"price": 2.79,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/816",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000816/10000816_thumb.png",
+"category": "COLD CUTS, PORK AND SAUSAGES",
+"barcode": "",
+"product_id": "816",
+"town": "METRO Supermarket Παραλίμνι",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.045444,34.003194",
+"extra": {
+"address": "Λεωφόρος Πρωταρά 212, 5290 Παραλίμνι",
 "offer": true
 }
 },
@@ -32390,10 +32390,10 @@
 "category": "HALLOUMI",
 "barcode": "",
 "product_id": "215",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -32561,10 +32561,10 @@
 "category": "SHAMPOOS AND CONDITIONERS",
 "barcode": "",
 "product_id": "2824",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -33606,10 +33606,10 @@
 "category": "HOUSEHOLD CLEANING PRODUCTS",
 "barcode": "",
 "product_id": "3322",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -33853,10 +33853,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "421",
-"town": "O Κήπος της Εδέμ Ελλάδος Πάφος",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.786861,32.432500",
+"town": "O Κήπος της Εδέμ Αγαπήνωρος Πάφος",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.767750,32.419611",
 "extra": {
-"address": "Ελλαδος 63 8020 Παφος",
+"address": "Αγαπήνωρος 13, 8049 Πάφος ",
 "offer": false
 }
 },
@@ -33872,29 +33872,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "421",
-"town": "O Κήπος της Εδέμ Αγαπήνωρος Πάφος",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.767750,32.419611",
+"town": "O Κήπος της Εδέμ Ελλάδος Πάφος",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.786861,32.432500",
 "extra": {
-"address": "Αγαπήνωρος 13, 8049 Πάφος ",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Mas - Mary's Market",
-"name": "PETRIDES (L) 6 ΤΕΜΑΧΙΑ",
-"price": 2.9,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/421",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000421/10000421_thumb.png",
-"category": "EGGS",
-"barcode": "",
-"product_id": "421",
-"town": "Mas - Mary’s Market",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
-"extra": {
-"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
+"address": "Ελλαδος 63 8020 Παφος",
 "offer": false
 }
 },
@@ -33914,6 +33895,25 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=34.688222,33.030917",
 "extra": {
 "address": "Le Corbusier 47, (Naafi area) 3501 Λεμεσός",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Mas - Mary's Market",
+"name": "PETRIDES (L) 6 ΤΕΜΑΧΙΑ",
+"price": 2.9,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/421",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000421/10000421_thumb.png",
+"category": "EGGS",
+"barcode": "",
+"product_id": "421",
+"town": "Mas - Mary’s Market",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
+"extra": {
+"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
 "offer": false
 }
 },
@@ -33948,10 +33948,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "421",
-"town": "METRO Supermarket Στρόβολος",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.125667,33.324222",
+"town": "METRO Supermarket Λάρνακα",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
 "extra": {
-"address": "Σπύρου Κυπριανού 365, 2046 Στρόβολος",
+"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα ",
 "offer": false
 }
 },
@@ -34803,10 +34803,10 @@
 "category": "FRESH MILK",
 "barcode": "",
 "product_id": "35",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -43524,10 +43524,10 @@
 "category": "FROZEN PASTA, PIZZA AND PASTRIES",
 "barcode": "",
 "product_id": "1513",
-"town": "Sypal - ORANGE Έγκωμη",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.159917,33.316694",
+"town": "Sypal - ORANGE Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.138778,33.308972",
 "extra": {
-"address": "Λεωφόρος 28ης Οκτωβρίου 33, 2414, Έγκωμη",
+"address": "Λυκαβητού 4, 2334, Λακατάμια",
 "offer": true
 }
 },
@@ -43562,10 +43562,10 @@
 "category": "FROZEN PASTA, PIZZA AND PASTRIES",
 "barcode": "",
 "product_id": "1513",
-"town": "Sypal - ORANGE Άγιος Ιωάννης",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.678667,33.017611",
+"town": "Sypal - ORANGE Έγκωμη",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.159917,33.316694",
 "extra": {
-"address": "Γεώργιου Αβέρωφ 23, 3061, Aγ. Ιωάννης",
+"address": "Λεωφόρος 28ης Οκτωβρίου 33, 2414, Έγκωμη",
 "offer": true
 }
 },
@@ -43581,30 +43581,11 @@
 "category": "FROZEN PASTA, PIZZA AND PASTRIES",
 "barcode": "",
 "product_id": "1513",
-"town": "Sypal - ORANGE Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.138778,33.308972",
+"town": "Sypal - ORANGE Άγιος Ιωάννης",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.678667,33.017611",
 "extra": {
-"address": "Λυκαβητού 4, 2334, Λακατάμια",
+"address": "Γεώργιου Αβέρωφ 23, 3061, Aγ. Ιωάννης",
 "offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Sypal - Σ.Τ.Κ. ΤΙΡΚΑΣ",
-"name": "Chrisi Zimi Sfoliata 850g",
-"price": 2.99,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/1513",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001513/10001513_thumb.png",
-"category": "FROZEN PASTA, PIZZA AND PASTRIES",
-"barcode": "",
-"product_id": "1513",
-"town": "Sypal - Σ.Τ.Κ. ΤΙΡΚΑΣ Πολεμίδια",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.691333,32.995028",
-"extra": {
-"address": "1ος Δρόμος 54, 4156, Κάτω Πολεμίδια, Λεμεσός",
-"offer": false
 }
 },
 {
@@ -43623,6 +43604,25 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=34.697306,33.064611",
 "extra": {
 "address": "Λεωφόρος Αγίου Αθανασίου &amp; Καντάρας 61, 4102, Λινόπετρα, Λεμεσός",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Sypal - Σ.Τ.Κ. ΤΙΡΚΑΣ",
+"name": "Chrisi Zimi Sfoliata 850g",
+"price": 2.99,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/1513",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001513/10001513_thumb.png",
+"category": "FROZEN PASTA, PIZZA AND PASTRIES",
+"barcode": "",
+"product_id": "1513",
+"town": "Sypal - Σ.Τ.Κ. ΤΙΡΚΑΣ Πολεμίδια",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.691333,32.995028",
+"extra": {
+"address": "1ος Δρόμος 54, 4156, Κάτω Πολεμίδια, Λεμεσός",
 "offer": false
 }
 },
@@ -43657,10 +43657,10 @@
 "category": "FROZEN PASTA, PIZZA AND PASTRIES",
 "barcode": "",
 "product_id": "1513",
-"town": "MAS - ΜΙΚΡΟΠΟΛΙΣ Παλιομέτοχο",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.133194,33.203583",
+"town": "MAS - ΜΙΚΡΟΠΟΛΙΣ Αθαλάσσας",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.141694,33.369861",
 "extra": {
-"address": "Λεωφόρος Αρχ.Μακαρίου 87,2682, Παλιομέτοχο,Λευκωσία",
+"address": "ΑΝΔΡΕΑ ΔΗΜΗΤΡΙΟΥ 63, 2024, Στρόβολος, Λευκωσία",
 "offer": true
 }
 },
@@ -46260,10 +46260,10 @@
 "category": "BUTTER AND MARGATINE",
 "barcode": "",
 "product_id": "974",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -53518,10 +53518,10 @@
 "category": "RICE",
 "barcode": "",
 "product_id": "1136",
-"town": "Mas - Mary’s Veggies",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.688222,33.030917",
+"town": "Mas - Mary’s Market",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
 "extra": {
-"address": "Le Corbusier 47, (Naafi area) 3501 Λεμεσός",
+"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
 "offer": false
 }
 },
@@ -53537,10 +53537,10 @@
 "category": "RICE",
 "barcode": "",
 "product_id": "1136",
-"town": "Mas - Mary’s Market",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.687833,33.026028",
+"town": "Mas - Mary’s Veggies",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.688222,33.030917",
 "extra": {
-"address": "Eric Mendelsohn 3, (Naafi area) 3501 Λεμεσός",
+"address": "Le Corbusier 47, (Naafi area) 3501 Λεμεσός",
 "offer": false
 }
 },
@@ -55988,10 +55988,10 @@
 "category": "SHAMPOOS AND CONDITIONERS",
 "barcode": "",
 "product_id": "2773",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -57413,10 +57413,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "422",
-"town": "Ioannides Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.116083,33.293500",
+"town": "Ioannides Αγιοί Ομολογητές",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.161389,33.354500",
 "extra": {
-"address": "Σποράδων 33, Ανθούπολη, 2303 Λακατάμια",
+"address": "Σπετσών 22, Αγίοι Ομολογητές, 1082 Λευκωσία",
 "offer": false
 }
 },
@@ -57432,10 +57432,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "422",
-"town": "Ioannides Αγιοί Ομολογητές",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.161389,33.354500",
+"town": "Ioannides Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.116083,33.293500",
 "extra": {
-"address": "Σπετσών 22, Αγίοι Ομολογητές, 1082 Λευκωσία",
+"address": "Σποράδων 33, Ανθούπολη, 2303 Λακατάμια",
 "offer": false
 }
 },
@@ -57508,6 +57508,25 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "422",
+"town": "METRO Supermarket Λάρνακα",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
+"extra": {
+"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα ",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Metro",
+"name": "PETRIDES (Μ) 12 ΤΕΜΑΧΙΑ",
+"price": 4.35,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/422",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000422/10000422_thumb.png",
+"category": "EGGS",
+"barcode": "",
+"product_id": "422",
 "town": "METRO Supermarket Στρόβολος",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.125667,33.324222",
 "extra": {
@@ -57527,29 +57546,10 @@
 "category": "EGGS",
 "barcode": "",
 "product_id": "422",
-"town": "METRO Express Λάρνακα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
+"town": "METRO Supermarket Πλατύ",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.148444,33.392611",
 "extra": {
-"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Metro",
-"name": "PETRIDES (Μ) 12 ΤΕΜΑΧΙΑ",
-"price": 4.35,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/422",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10000422/10000422_thumb.png",
-"category": "EGGS",
-"barcode": "",
-"product_id": "422",
-"town": "METRO Supermarket Λάρνακα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
-"extra": {
-"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα ",
+"address": "Θεσσαλονίκης 9, 2122 Πλατύ Αγλαντζιάς",
 "offer": false
 }
 },
@@ -59484,10 +59484,10 @@
 "category": "INSTANT COFFEE",
 "barcode": "",
 "product_id": "2312",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -60890,10 +60890,10 @@
 "category": "SOFT DRINKS AND SODA",
 "barcode": "",
 "product_id": "2233",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -63835,10 +63835,10 @@
 "category": "OLIVE OIL",
 "barcode": "",
 "product_id": "896",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -64196,10 +64196,10 @@
 "category": "SOFT DRINKS AND SODA",
 "barcode": "",
 "product_id": "2194",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -65279,10 +65279,10 @@
 "category": "SOFT DRINKS AND SODA",
 "barcode": "",
 "product_id": "2200",
-"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
+"town": "LIDL Λακατάμια",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
 "extra": {
-"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
+"address": "Αξιού 81, 2311 Λακατάμια",
 "offer": false
 }
 },
@@ -72898,10 +72898,10 @@
 "category": "FROZEN FISH AND SEAFOOD",
 "barcode": "",
 "product_id": "1432",
-"town": "METRO Exprress Παραλίμνι",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.045444,34.003194",
+"town": "METRO Express Στρόβολος",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.125667,33.324222",
 "extra": {
-"address": "Λεωφόρος Πρωταρά 212, 5290 Παραλίμνι",
+"address": "Σπύρου Κυπριανού 365, 2046 Στρόβολος",
 "offer": false
 }
 },
@@ -72936,45 +72936,26 @@
 "category": "FROZEN FISH AND SEAFOOD",
 "barcode": "",
 "product_id": "1432",
-"town": "METRO Express Στρόβολος",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.125667,33.324222",
-"extra": {
-"address": "Σπύρου Κυπριανού 365, 2046 Στρόβολος",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Metro",
-"name": "Qualifood Shrimps Cooked Large 500g",
-"price": 7.95,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/1432",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001432/10001432_thumb.png",
-"category": "FROZEN FISH AND SEAFOOD",
-"barcode": "",
-"product_id": "1432",
-"town": "METRO Express Λάρνακα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.921028,33.624972",
-"extra": {
-"address": "Νικοδήμου Μυλωνά 1, 6050 Λάρνακα",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Metro",
-"name": "Qualifood Shrimps Cooked Large 500g",
-"price": 7.95,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/1432",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001432/10001432_thumb.png",
-"category": "FROZEN FISH AND SEAFOOD",
-"barcode": "",
-"product_id": "1432",
 "town": "METRO Supermarket Παραλίμνι",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.045444,34.003194",
+"extra": {
+"address": "Λεωφόρος Πρωταρά 212, 5290 Παραλίμνι",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Metro",
+"name": "Qualifood Shrimps Cooked Large 500g",
+"price": 7.95,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/1432",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001432/10001432_thumb.png",
+"category": "FROZEN FISH AND SEAFOOD",
+"barcode": "",
+"product_id": "1432",
+"town": "METRO Exprress Παραλίμνι",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.045444,34.003194",
 "extra": {
 "address": "Λεωφόρος Πρωταρά 212, 5290 Παραλίμνι",
@@ -73016,6 +72997,25 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=35.172167,33.377917",
 "extra": {
 "address": "Τζων Κέννεντυ 26,1046 Παλουριώτισσα",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Mas - Μικροπολις",
+"name": "Qualifood Shrimps Cooked Large 500g",
+"price": 7.99,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/1432",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10001432/10001432_thumb.png",
+"category": "FROZEN FISH AND SEAFOOD",
+"barcode": "",
+"product_id": "1432",
+"town": "MAS - ΜΙΚΡΟΠΟΛΙΣ Αθαλάσσας",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.141694,33.369861",
+"extra": {
+"address": "ΑΝΔΡΕΑ ΔΗΜΗΤΡΙΟΥ 63, 2024, Στρόβολος, Λευκωσία",
 "offer": false
 }
 },
@@ -73886,48 +73886,48 @@
 "category": "ADULT DIAPERS",
 "barcode": "",
 "product_id": "2940",
-"town": "Sklavenitis Δρομολαξιά",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.869222,33.594556",
-"extra": {
-"address": "Λεωφόρος Ελευθερίας 26,7020 Λάρνακα",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Sklavenitis",
-"name": "Tender Easyware XLarge Pants 14pcs",
-"price": 7.9,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2940",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002940/10002940_thumb.png",
-"category": "ADULT DIAPERS",
-"barcode": "",
-"product_id": "2940",
-"town": "Sklavenitis Χαλκούτσα",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.691944,33.052444",
-"extra": {
-"address": "Γωνία Ομήρου & Πικασό, 3091 Λεμεσός",
-"offer": true
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Sklavenitis",
-"name": "Tender Easyware XLarge Pants 14pcs",
-"price": 7.9,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/2940",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002940/10002940_thumb.png",
-"category": "ADULT DIAPERS",
-"barcode": "",
-"product_id": "2940",
 "town": "Sklavenitis Τσερίου",
 "maps": "https://www.google.com/maps/search/?api=1&query=35.131528,33.338556",
 "extra": {
 "address": "Λεωφόρος Τσερίου 110, 1010 Λευκωσία",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Sklavenitis",
+"name": "Tender Easyware XLarge Pants 14pcs",
+"price": 7.9,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2940",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002940/10002940_thumb.png",
+"category": "ADULT DIAPERS",
+"barcode": "",
+"product_id": "2940",
+"town": "Sklavenitis Πέρα Χωριό Νήσου",
+"maps": "https://www.google.com/maps/search/?api=1&query=35.014083,33.394361",
+"extra": {
+"address": "Λεωφόρος Λεμεσού 34, 2572 Λευκωσία",
+"offer": true
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Sklavenitis",
+"name": "Tender Easyware XLarge Pants 14pcs",
+"price": 7.9,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/2940",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10002940/10002940_thumb.png",
+"category": "ADULT DIAPERS",
+"barcode": "",
+"product_id": "2940",
+"town": "Sklavenitis Δρομολαξιά",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.869222,33.594556",
+"extra": {
+"address": "Λεωφόρος Ελευθερίας 26,7020 Λάρνακα",
 "offer": true
 }
 },
@@ -73962,10 +73962,10 @@
 "category": "ADULT DIAPERS",
 "barcode": "",
 "product_id": "2940",
-"town": "Sklavenitis Πέρα Χωριό Νήσου",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.014083,33.394361",
+"town": "Sklavenitis Χαλκούτσα",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.691944,33.052444",
 "extra": {
-"address": "Λεωφόρος Λεμεσού 34, 2572 Λευκωσία",
+"address": "Γωνία Ομήρου & Πικασό, 3091 Λεμεσός",
 "offer": true
 }
 },
@@ -74475,10 +74475,10 @@
 "category": "LAUNDRY DETERGENTS",
 "barcode": "",
 "product_id": "3479",
-"town": "LIDL Λακατάμια",
-"maps": "https://www.google.com/maps/search/?api=1&query=35.110111,33.310083",
+"town": "LIDL Λεμεσός - Φραγκλίνου Ρούσβελτ",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.668833,33.028667",
 "extra": {
-"address": "Αξιού 81, 2311 Λακατάμια",
+"address": "Φραγκλίνου Ρούσβελτ 45, 3046 Λεμεσός",
 "offer": false
 }
 },
@@ -75102,25 +75102,6 @@
 "category": "BABY MILK",
 "barcode": "",
 "product_id": "3794",
-"town": "SUPER DISCOUNT STORE Ζακάκι",
-"maps": "https://www.google.com/maps/search/?api=1&query=34.662639,33.015833",
-"extra": {
-"address": "Φρακλίνου Ρούσβελτ 152, 3048 Ζακάκι ",
-"offer": false
-}
-},
-{
-"source": "ekalathi",
-"side": "S",
-"store": "Super Discount Store",
-"name": "Milupa Aptamil No.4 400g",
-"price": 8.7,
-"currency": "EUR",
-"url": "https://www.e-kalathi.gov.cy/product-information/3794",
-"image": "https://e-kalathi.b-cdn.net/assets/img/products/10003794/10003794_thumb.png",
-"category": "BABY MILK",
-"barcode": "",
-"product_id": "3794",
 "town": "SUPER DISCOUNT STORE Λιβάδια",
 "maps": "https://www.google.com/maps/search/?api=1&query=34.943361,33.618556",
 "extra": {
@@ -75163,6 +75144,25 @@
 "maps": "https://www.google.com/maps/search/?api=1&query=34.906139,33.572556",
 "extra": {
 "address": "Ευρώπης 1, ΤΚ 7700, Αραδίππου,Λάρνακα",
+"offer": false
+}
+},
+{
+"source": "ekalathi",
+"side": "S",
+"store": "Super Discount Store",
+"name": "Milupa Aptamil No.4 400g",
+"price": 8.7,
+"currency": "EUR",
+"url": "https://www.e-kalathi.gov.cy/product-information/3794",
+"image": "https://e-kalathi.b-cdn.net/assets/img/products/10003794/10003794_thumb.png",
+"category": "BABY MILK",
+"barcode": "",
+"product_id": "3794",
+"town": "SUPER DISCOUNT STORE Ζακάκι",
+"maps": "https://www.google.com/maps/search/?api=1&query=34.662639,33.015833",
+"extra": {
+"address": "Φρακλίνου Ρούσβελτ 152, 3048 Ζακάκι ",
 "offer": false
 }
 },
