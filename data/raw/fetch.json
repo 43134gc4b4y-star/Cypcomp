@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-27T12:39:49+00:00",
+"fetched_at": "2026-12-27T10:35:09+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -240864,6 +240864,54 @@
 "product_id": "gtin-8011607418916",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Chloe Philippou - Nicosia",
+"name": "Garden Lip Oil Sunset Kiss",
+"price": 6.24,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/garden-sunset-kiss-hydrating-lip-oil-3",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/04/c757bedd-b92a-441f-90a2-84ff56658147.jpg",
+"category": "Cosmetics",
+"barcode": "5205962008063",
+"product_id": "gtin-5205962008063",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chloe+Philippou+-+Nicosia+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
+"name": "Panthenol Extra Baby Sun Care Lotion SPF50 200 ml + Baby Body Milk 100 ml",
+"price": 28.75,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/panthenol-extra-baby-sun-care-lotion-spf50-200-ml-baby-body-milk-100-ml-pharmacy-epharmadora-by-pg-loizou-i",
+"image": "https://epharmadora.com/files/products/afe74a5d14f0b70be6df1a9ad1a13139.jpeg",
+"category": "Pharmacy Epharmadora by P.G Loizou I",
+"barcode": "35154",
+"product_id": "gtin-35154",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Nektaria Konstantinou - Lakatamia",
+"name": "Nuxe Men Youth And Energy Serum 30Ml",
+"price": 45.0,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/nuxe-men-youth-and-energy-serum-30-millilitres",
+"image": "",
+"category": "Skincare",
+"barcode": "3264680046414",
+"product_id": "gtin-3264680046414",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Nektaria+Konstantinou+-+Lakatamia+Cyprus",
 "extra": {}
 }
 ]
