@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-26T10:14:33+00:00",
+"fetched_at": "2026-12-27T10:48:05+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -43621,22 +43621,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
-"name": "Davidoff Men's Cool  For Him  Water Reborn Edt Spray for him  2.54 Oz Fragrances",
-"price": 55.29,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/davidoff-cool-water-reborn-man-edt-75ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/cae173d0-90a5-464d-968b-05f1387e1f7e.jpg",
-"category": "Eau de Toilette",
-"barcode": "3616302038794",
-"product_id": "gtin-3616302038794",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Andreas Rizeq",
 "name": "Loreal Brow Artist Xpert 109 Ebony",
 "price": 8.2,
@@ -45143,7 +45127,7 @@
 "side": "S",
 "store": "Pharmacy Eleni Stamatogianni",
 "name": "Radiant Air Finish Long Lasting Makeup Skin Tone 03 40Ml",
-"price": 21.11,
+"price": 21.6,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/radiant-air-finish-long-lasting-makeup-skin-tone-03-40ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/d990fc18-2aac-4043-81c3-7fcefd39995f.jpg",
@@ -176176,22 +176160,6 @@
 "product_id": "gtin-5060565101241",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Stamatogianni+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Christiana Kari",
-"name": "CLIPP HAND CREAM POCKET SIZE 22GR",
-"price": 3.0,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/clipp-hand-cream-pocket-size-22gr",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/7ad7438b-549b-4da2-a2ff-95ff17a0ecb7.jpg",
-"category": "Hand Creams",
-"barcode": "773008351053",
-"product_id": "gtin-773008351053",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Christiana+Kari+Cyprus",
 "extra": {}
 },
 {
