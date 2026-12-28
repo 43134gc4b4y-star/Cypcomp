@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-28T11:56:43+00:00",
+"fetched_at": "2026-12-28T12:51:16+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -104213,7 +104213,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Medadvice",
 "name": "Korres White Blossom Body Cleanser 250ml",
 "price": 7.29,
 "currency": "EUR",
@@ -104223,7 +104223,7 @@
 "barcode": "5203069094729",
 "product_id": "gtin-5203069094729",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Medadvice+Cyprus",
 "extra": {}
 },
 {
@@ -124295,7 +124295,7 @@
 "side": "S",
 "store": "Pharmacy Ayios Minas",
 "name": "Shiseido Natural Deep Ivory Shade Glow Matte Refill Foundation I60",
-"price": 28.99,
+"price": 28.98,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/shiseido-natural-deep-ivory-shade-glow-matte-refill-foundation-i60",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/ab5ada15-ec77-4d31-a519-b3084f7385a8.png",
@@ -129639,7 +129639,7 @@
 "side": "S",
 "store": "Pharmacy Eleni Kiza",
 "name": "Nivea Diuble Effect Eye Make Up Remover 125Ml",
-"price": 6.0,
+"price": 5.87,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/nivea-double-effect-eye-make-up-remover-125ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/e76fd638-3b20-4e79-80aa-f4da37bf8f35.jpg",
@@ -130661,17 +130661,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Christina Papagiorgiou - Larnaca",
+"store": "Pharmacy Ayios Minas",
 "name": "Shiseido Sports Bb Compact Medium",
 "price": 45.0,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-christina-papagiorgiou-larnaca/p/shiseido-gsc-sports-bb-compact-medium-dark-03-foundation",
+"url": "https://fetch.com.cy/p/shiseido-gsc-sports-bb-compact-medium-dark-03-foundation",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/751fe9ec-1b99-4026-aeb9-5cbb157b1819.jpg",
 "category": "Cosmetics",
 "barcode": "729238155756",
 "product_id": "gtin-729238155756",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Christina+Papagiorgiou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -151061,7 +151061,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Chara Nicolaou Mega Cross Platy",
 "name": "Korres Thyme Honey Bath Body Shower Gel 250Ml",
 "price": 6.88,
 "currency": "EUR",
@@ -151071,7 +151071,7 @@
 "barcode": "5203069123115",
 "product_id": "gtin-5203069123115",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Chara+Nicolaou+Mega+Cross+Platy+Cyprus",
 "extra": {}
 },
 {
