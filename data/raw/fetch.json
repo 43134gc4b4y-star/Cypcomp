@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-27T10:35:09+00:00",
+"fetched_at": "2026-12-28T11:56:43+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -60485,7 +60485,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Savvas Rotos",
 "name": "Leciel Solo Eyeshadow Shimmering 760 Purple",
 "price": 8.95,
 "currency": "EUR",
@@ -60495,7 +60495,7 @@
 "barcode": "5291283006246",
 "product_id": "gtin-5291283006246",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Savvas+Rotos+Cyprus",
 "extra": {}
 },
 {
@@ -64213,7 +64213,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Andria Neocleous - Kato Polemidia",
 "name": "La Roche Posay Cicaplast Face Cream B5+ 40Ml",
 "price": 10.0,
 "currency": "EUR",
@@ -64223,7 +64223,7 @@
 "barcode": "3337875816809",
 "product_id": "gtin-3337875816809",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andria+Neocleous+-+Kato+Polemidia+Cyprus",
 "extra": {}
 },
 {
