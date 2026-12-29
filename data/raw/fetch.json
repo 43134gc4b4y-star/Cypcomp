@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-28T11:42:33+00:00",
+"fetched_at": "2026-12-29T11:30:04+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -5029,7 +5029,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Liza Papadopoulou - Larnaca",
+"store": "Pharmacy Ayios Minas",
 "name": "Oral-B Pro Sensitive Clean Electric Toothbrush Replacement Heads 2 Pieces",
 "price": 15.89,
 "currency": "EUR",
@@ -5039,7 +5039,7 @@
 "barcode": "8006540847060",
 "product_id": "gtin-8006540847060",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+Papadopoulou+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -7799,9 +7799,9 @@
 "side": "S",
 "store": "Pharmacy Margarita Antoniou - Agios Dometios",
 "name": "Bionike Defence Hair Pro Ultra Gentle Shampoo 200Ml",
-"price": 10.54,
+"price": 12.41,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/bionike-defence-hair-pro-ultra-gentle-shampoo-200ml",
+"url": "https://fetch.com.cy/s/pharmacy-margarita-antoniou-agios-dometios/p/bionike-defence-hair-pro-ultra-gentle-shampoo-200ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/6530fa44-9ca3-4123-80cb-00380e500811.jpg",
 "category": "Body Care",
 "barcode": "8029041161015",
@@ -241584,6 +241584,38 @@
 "product_id": "https://fetch.com.cy/p/lanes-yogi-herbal-tea-detox",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Etherio+Bio+Stores+-+Larnakos+Ave+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Epharmadora by P.G Loizou I",
+"name": "Ecolife Insulated Coffee Mug 500 ml, Squares Design",
+"price": 28.74,
+"currency": "EUR",
+"url": "https://fetch.com.cy/p/ecolife-insulated-coffee-mug-500-ml-squares-design",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/65f261dc-87c3-4a58-ab9f-3439f9251c9b/21985e4a-9c32-4e45-a014-3f2ca2576c6e.jpg",
+"category": "Pharmacy Epharmadora by P.G Loizou I",
+"barcode": "5208009004844",
+"product_id": "gtin-5208009004844",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Michael - Limassol",
+"name": "Johnson'S Baby Shampoo 300Ml",
+"price": 3.3,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/johnsons-baby-shampoo-300ml-classic",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/6bab7179-5470-4a05-85c3-eb8f5521ac91.jpg",
+"category": "Pharmacy Eleni Michael - Limassol",
+"barcode": "3574669907538",
+"product_id": "gtin-3574669907538",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 }
 ]
