@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-29T11:30:04+00:00",
+"fetched_at": "2026-12-29T11:57:26+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -22373,22 +22373,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Emoform Gum Care Toothpaste 75Ml",
-"price": 7.4,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/emoform-gum-care-toothpaste-75ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/0012c228-35d8-4724-8c24-2168def2c66e.jpg",
-"category": "Toothpastes",
-"barcode": "7611841701136",
-"product_id": "gtin-7611841701136",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Spiritou - Strovolos",
 "name": "Intermed Unicept Toothpaste 100ml",
 "price": 7.04,
@@ -23369,7 +23353,7 @@
 "name": "Weleda Mama Body Butter 150Ml",
 "price": 33.36,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-elina-tsielepi/p/weleda-mama-body-butter-150ml",
+"url": "https://fetch.com.cy/p/weleda-mama-body-butter-150ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/78042418-c28d-4f44-93d3-b39c6c49642d.jpg",
 "category": "Body Lotions",
 "barcode": "4001638530088",
@@ -25733,7 +25717,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Antzelina - Larnaca",
+"store": "Pharmacy Ayios Minas",
 "name": "Every Day Super Sensitive 10'S",
 "price": 1.43,
 "currency": "EUR",
@@ -25743,7 +25727,7 @@
 "barcode": "5201263018992",
 "product_id": "gtin-5201263018992",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -26277,17 +26261,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Eleni Michael - Limassol",
 "name": "Johnson'S Baby Shampoo 300Ml",
-"price": 2.58,
+"price": 3.3,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/johnsons-baby-shampoo-300ml-classic",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-michael-limassol/p/johnsons-baby-shampoo-300ml-classic",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/6bab7179-5470-4a05-85c3-eb8f5521ac91.jpg",
 "category": "Shampoos",
 "barcode": "3574669907538",
 "product_id": "gtin-3574669907538",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Michael+-+Limassol+Cyprus",
 "extra": {}
 },
 {
