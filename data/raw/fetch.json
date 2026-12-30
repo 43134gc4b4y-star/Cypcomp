@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-29T11:15:52+00:00",
+"fetched_at": "2026-12-30T11:15:45+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -44153,7 +44153,7 @@
 "name": "Korres Basil Lemon Body Milk 200ml",
 "price": 11.4,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/korres-basil-lemon-body-milk-200ml-67em",
+"url": "https://fetch.com.cy/s/pharmacy-karacosta-nicosia/p/korres-basil-lemon-body-milk-200ml-67em",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/6705865d-2fdd-4ddb-92ef-695fdccd2ab8.jpg",
 "category": "Bath & Shower Products",
 "barcode": "5203069036569",
@@ -242032,6 +242032,38 @@
 "product_id": "gtin-7640162325493",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Liza+%26+Victoria+Varelia%E2%80%99s+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Xenios Xenophontos Pharmacy",
+"name": "BURBERRY LONDON MEN EAU DE TOILETTE 100ML",
+"price": 87.3,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/xenions-xenophontos-pharmacy/p/burberry-london-men-eau-de-toilette-100ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/a1d497bc-5cac-4902-a52b-e10e5b4ceda9.jpg",
+"category": "Xenios Xenophontos Pharmacy",
+"barcode": "3614226905215",
+"product_id": "gtin-3614226905215",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Xenios+Xenophontos+Pharmacy+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Antzelina - Larnaca",
+"name": "L'Oreal Excellence Creme Permanent Hair Dye 7.43 Copper Gold Blonde",
+"price": 10.81,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-antzelina-larnaca/p/loreal-excellence-creme-permanent-hair-dye-743-copper-gold-blonde",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/6d187275-56f3-4750-a065-05a20b6d38f1.jpg",
+"category": "Pharmacy Antzelina - Larnaca",
+"barcode": "3600522825517",
+"product_id": "gtin-3600522825517",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
 "extra": {}
 }
 ]
