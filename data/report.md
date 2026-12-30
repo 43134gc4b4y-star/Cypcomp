@@ -1,8 +1,8 @@
 # Compare Cyprus - daily run
 
-- Updated: 2026-12-30T12:06+00:00
+- Updated: 2026-12-30T12:42+00:00
 - 1 EUR = 55.0983 TRY (2026-12-29)
-- North products read: 25114, South prices read: 19451
+- North products read: 25114, South prices read: 19446
 - **Compared items on the website: 437** (cheaper in North: 169, South: 266)
 - Web requests: 0
 

@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-30T12:04:03+00:00",
+"fetched_at": "2026-12-30T12:40:20+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -158981,17 +158981,17 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Eleni Kiza",
 "name": "L'Oreal Age Perfect Cell Renewal Day Cream 1 7 Oz 1Pc",
 "price": 23.8,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/loreal-paris-age-perfect-cell-renew-day-cream-50ml",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-kiza/p/loreal-paris-age-perfect-cell-renew-day-cream-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/19af779d-6f2e-4454-aed0-6c543f9f7c93.jpg",
 "category": "Skincare",
 "barcode": "3600522323297",
 "product_id": "gtin-3600522323297",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Kiza+Cyprus",
 "extra": {}
 },
 {
@@ -160949,7 +160949,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Ayios Minas",
 "name": "Gillette Venus With Olay Coconut For Women",
 "price": 11.25,
 "currency": "EUR",
@@ -160959,7 +160959,7 @@
 "barcode": "7702018587230",
 "product_id": "gtin-7702018587230",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -165029,22 +165029,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "O.B. ORIGINAL SUPER 16 TAMPONS",
-"price": 3.2,
-"currency": "EUR",
-"url": "https://fetch.com.cy/p/ob-original-super-tampons-16-pieces",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2026/01/3a7e429c-d8b9-4460-8816-2bb0b1d2fbc3.png",
-"category": "Intimate Hygiene & Menstrual Protections",
-"barcode": "3574660089332",
-"product_id": "gtin-3574660089332",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy VTC",
 "name": "Gentle Day Women's Sensitive Care Organic Super Tampons 18",
 "price": 4.47,
@@ -166935,9 +166919,9 @@
 "side": "S",
 "store": "Pharmacy Yiangou - Egkomi",
 "name": "Korres Citrus Shower Gel 250ml",
-"price": 8.6,
+"price": 8.62,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/korres-citrus-shower-gel",
+"url": "https://fetch.com.cy/s/pharmacy-yiangou-egkomi/p/korres-citrus-shower-gel",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/02115b2b-2371-44df-a4e8-5d045ae0002e.jpg",
 "category": "Body Washes",
 "barcode": "5203069019524",
@@ -191189,22 +191173,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Emoform Gum Care Toothpaste 75Ml",
-"price": 7.4,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/emoform-gum-care-toothpaste-75ml",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/0012c228-35d8-4724-8c24-2168def2c66e.jpg",
-"category": "Pharmacy Ayios Minas",
-"barcode": "7611841701136",
-"product_id": "gtin-7611841701136",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Dalon Hair & Body Mist Rose Champagne 100ml",
 "price": 5.67,
@@ -191273,7 +191241,7 @@
 "name": "Weleda Mama Body Butter 150Ml",
 "price": 33.36,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-elina-tsielepi/p/weleda-mama-body-butter-150ml",
+"url": "https://fetch.com.cy/p/weleda-mama-body-butter-150ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/78042418-c28d-4f44-93d3-b39c6c49642d.jpg",
 "category": "Pharmacy Elina Tsielepi",
 "barcode": "4001638530088",
@@ -193237,22 +193205,6 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Goody 76015 Medium Claw Clips Hair Accessories X4",
-"price": 4.07,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/goody-76015-medium-claw-clips-x4",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/68390c26-ce07-45b3-89c6-77a770d8726e.jpeg",
-"category": "Pharmacy Ayios Minas",
-"barcode": "41457760154",
-"product_id": "gtin-41457760154",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "MISSHA Super Aqua Ultra Hyalron Cream 70ml",
 "price": 29.28,
@@ -194848,22 +194800,6 @@
 "product_id": "gtin-810052466828",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Ziggas Tweezers 1Pc",
-"price": 4.7,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/ziggas-silver-tweezers",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/9447467b-c759-4cc5-bcdd-6b1a38630f05.jpg",
-"category": "Pharmacy Ayios Minas",
-"barcode": "5290884001698",
-"product_id": "gtin-5290884001698",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -198080,22 +198016,6 @@
 "product_id": "gtin-8809782556901",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Giorgio Armani Si Gift Set 30Ml Eau De Parfum + 75Ml Perfumed Body Lotion",
-"price": 62.5,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/giorgio-armani-si-gift-set-30ml-eau-de-parfum-75ml-perfumed-body-lotion",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/07/e1d9bea8-50c9-439c-b1a7-6b6fa916225e.jpg",
-"category": "Pharmacy Ayios Minas",
-"barcode": "3614272757677",
-"product_id": "gtin-3614272757677",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
