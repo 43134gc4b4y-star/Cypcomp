@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-30T11:15:45+00:00",
+"fetched_at": "2026-12-30T12:04:03+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -52389,7 +52389,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Ayios Minas",
+"store": "Pharmacy Andreas Rizeq",
 "name": "Garden Bronzing Glow Shimmer Body Lotion 200Ml (Redstone Power)",
 "price": 14.7,
 "currency": "EUR",
@@ -52399,7 +52399,7 @@
 "barcode": "5205962007813",
 "product_id": "gtin-5205962007813",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Andreas+Rizeq+Cyprus",
 "extra": {}
 },
 {
@@ -53657,7 +53657,7 @@
 "name": "Tender Medium No2 Adult Incontinence Diapers 12 Pieces",
 "price": 7.89,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-all-4-you-egkomi-2/p/tender-medium-no2-adult-incontinence-diapers-12-pieces",
+"url": "https://fetch.com.cy/p/tender-medium-no2-adult-incontinence-diapers-12-pieces",
 "image": "https://www.supermarketcy.com.cy/images/styles/product/5290013022594.jpg",
 "category": "Incontinence Protection",
 "barcode": "5290013022594",
@@ -53696,22 +53696,6 @@
 "product_id": "gtin-3282779139694",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Yiangou+-+Egkomi+Cyprus",
-"extra": {}
-},
-{
-"source": "fetch",
-"side": "S",
-"store": "Pharmacy Ayios Minas",
-"name": "Oral B Stages Power Frozen Replacement Head Brushes For Electric Toothbrush (91649327) 2Pieces",
-"price": 16.71,
-"currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-ayios-minas-egkomi/p/oral-b-stages-power-frozen-replacement-head-brushes-for-electric-toothbrush-91649327-2pieces",
-"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/eb319e94-456e-49f6-abc5-a3b66b2e9970.jpg",
-"category": "Pacifiers & Teething Tools",
-"barcode": "4210201383246",
-"product_id": "gtin-4210201383246",
-"town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Ayios+Minas+Cyprus",
 "extra": {}
 },
 {
@@ -83767,7 +83751,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Kikka Boo Silicone Bib Bear With Me Pink",
-"price": 5.87,
+"price": 4.89,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/kikka-boo-silicone-bib-bear-with-me-pink",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/57290825-5372-499e-bdfd-58d25f41f772.jpg",
@@ -84103,7 +84087,7 @@
 "side": "S",
 "store": "Pharmacy Ayios Minas",
 "name": "MAM Perfect & Clip It! Silicone Soother & Clip Pink 0M+",
-"price": 9.95,
+"price": 9.73,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/mam-perfect-clip-it-silicone-soother-clip-pink-0m",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/b3d07aea-4e55-4f08-9272-8b0b5201e5d8.png",
@@ -144681,7 +144665,7 @@
 "name": "Oral B Toothpaste Mint With Active Fluoride 100 Ml",
 "price": 2.99,
 "currency": "EUR",
-"url": "https://fetch.com.cy/p/oral-b-toothpaste-mint-with-active-fluoride-100-ml",
+"url": "https://fetch.com.cy/s/e-f-pharmacy-fragkiskos-marios-triantafyllou/p/oral-b-toothpaste-mint-with-active-fluoride-100-ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/09/6a78c6e8-6cea-4137-a782-16c506668d75.jpg",
 "category": "Dental Care",
 "barcode": "5013965953354",
