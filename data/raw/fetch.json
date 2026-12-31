@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-30T11:03:07+00:00",
+"fetched_at": "2026-12-31T11:22:26+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -60791,9 +60791,9 @@
 "side": "S",
 "store": "Pharmacy IZK - Larnaca",
 "name": "Burberry Men's Hero Gift Set Fragrances",
-"price": 124.0,
+"price": 114.08,
 "currency": "EUR",
-"url": "https://fetch.com.cy/s/pharmacy-izk-larnaca/p/burberry-men-s-hero-gift-set-fragrances",
+"url": "https://fetch.com.cy/p/burberry-men-s-hero-gift-set-fragrances",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/08/6bc5e60d-fcb3-47f6-9663-fa6931ea75c1.jpg",
 "category": "Gift Boxes",
 "barcode": "3616303557683",
@@ -242480,6 +242480,22 @@
 "product_id": "gtin-8032956140747",
 "town": "Cyprus (Fetch delivery)",
 "maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Elpida+Petrou+Cyprus",
+"extra": {}
+},
+{
+"source": "fetch",
+"side": "S",
+"store": "Pharmacy Eleni Kiza",
+"name": "L'Oreal Age Perfect Cell Renewal Day Cream 1 7 Oz 1Pc",
+"price": 23.8,
+"currency": "EUR",
+"url": "https://fetch.com.cy/s/pharmacy-eleni-kiza/p/loreal-paris-age-perfect-cell-renew-day-cream-50ml",
+"image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/19af779d-6f2e-4454-aed0-6c543f9f7c93.jpg",
+"category": "Pharmacy Eleni Kiza",
+"barcode": "3600522323297",
+"product_id": "gtin-3600522323297",
+"town": "Cyprus (Fetch delivery)",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Eleni+Kiza+Cyprus",
 "extra": {}
 }
 ]
