@@ -1,6 +1,6 @@
 {
 "source": "fetch",
-"fetched_at": "2026-12-31T11:08:42+00:00",
+"fetched_at": "2027-01-01T11:35:01+00:00",
 "offers": [
 {
 "source": "fetch",
@@ -1783,7 +1783,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Gucci Bloom Eau De Parfum 50ml",
-"price": 109.48,
+"price": 118.0,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/gucci-bloom-eau-de-parfum-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/002a7642-c8d9-4bab-bb74-bf7ea8394435.jpg",
@@ -2647,7 +2647,7 @@
 "side": "S",
 "store": "Pharmacy Andria Neocleous - Kato Polemidia",
 "name": "Ariana Grande Ari Eau De Parfum 100ml",
-"price": 60.72,
+"price": 66.0,
 "currency": "EUR",
 "url": "https://fetch.com.cy/p/ariana-grande-ari-eau-de-parfum-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/10/6e6e9aaa-732e-4609-962f-8a5c39b45ecb.jpg",
@@ -3701,7 +3701,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Antzelina - Larnaca",
 "name": "Pampers Active Baby No.6 13-18Kg",
 "price": 10.59,
 "currency": "EUR",
@@ -3711,7 +3711,7 @@
 "barcode": "8006540180938",
 "product_id": "gtin-8006540180938",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Antzelina+-+Larnaca+Cyprus",
 "extra": {}
 },
 {
@@ -4821,7 +4821,7 @@
 {
 "source": "fetch",
 "side": "S",
-"store": "Pharmacy Epharmadora by P.G Loizou I",
+"store": "Pharmacy Papaellinas",
 "name": "Juicy Couture Viva La Juicy Edp 50Ml + Body Cream 125Ml",
 "price": 64.0,
 "currency": "EUR",
@@ -4831,7 +4831,7 @@
 "barcode": "719346266260",
 "product_id": "gtin-719346266260",
 "town": "Cyprus (Fetch delivery)",
-"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Epharmadora+by+P.G+Loizou+I+Cyprus",
+"maps": "https://www.google.com/maps/search/?api=1&query=Pharmacy+Papaellinas+Cyprus",
 "extra": {}
 },
 {
@@ -5287,7 +5287,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Elizabeth Arden Green Tea Eau De Parfum Spray For Women 100ml",
-"price": 35.88,
+"price": 44.85,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/elizabeth-arden-green-tea-eau-de-parfum-spray-for-women-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/products/071641dd-adf0-41fd-bec9-f31a7934265a/356f8874-5199-4093-81c6-4c389e8d8998.jpg",
@@ -7511,7 +7511,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Davidoff Cool Water Set Men Eau De Toilette 40ml + Shower Gel 50ml + After Shave Balm 50ml",
-"price": 44.16,
+"price": 55.2,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/davidoff-cool-water-set-men-eau-de-toilette-40ml-shower-gel-50ml-after-shave-balm-50ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/12/594d4be0-e57b-4861-8d4d-f74c646dfd9d.jpg",
@@ -8023,7 +8023,7 @@
 "side": "S",
 "store": "Pharmacy Epharmadora by P.G Loizou I",
 "name": "Dalon Body Mist Glow Me 100Ml",
-"price": 5.38,
+"price": 6.73,
 "currency": "EUR",
 "url": "https://fetch.com.cy/s/pharmacy-epharmadora-by-pg-loizou-i/p/dalon-body-mist-glow-me-100ml",
 "image": "https://d1vx58fgu4jqmf.cloudfront.net/api/v1/public/images/images/products/2025/05/1967a432-43f7-43dd-baf8-dd4083d48b18.png",
